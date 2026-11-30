@@ -75,9 +75,9 @@ MODULE A0_General
     
     LOCAL PERS robtarget RT:=   [[0,0,0],[0.5,-0.5,-0.5,0.5],[0,0,-1,0],[950,9E+09,9E+09,9E+09,0,9E+09]];!wRot1
     
-    LOCAL PERS robtarget RT0 := [[0,0,0],[0.5,-0.5,-0.5,0.5],[1,-1,0,0],[2962,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for search positions and Weld_2G_H and Weld_2G_V
+    LOCAL PERS robtarget RT0 := [[0,0,0],[0.5,-0.5,-0.5,0.5],[1,-1,0,0],[2184,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for search positions and Weld_2G_H and Weld_2G_V
     LOCAL PERS robtarget RT1 := [[0,-2,0],[0.93,-0.19,-0.25,0.19],[1,-1,-1,0],[2366.25,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for Weld_3G_E
-    LOCAL PERS robtarget RT2 := [[0,0,0],[0.45,-0.76,-0.47,0.09],[0,-2,1,1],[4583,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_SW and Weld_3F_SW_L
+    LOCAL PERS robtarget RT2 := [[0,0,0],[0.45,-0.76,-0.47,0.09],[0,-2,1,1],[2347,9E+09,9E+09,9E+09,-30,9E+09]];!wobjUse\ using for Weld_3F_SW and Weld_3F_SW_L
     LOCAL PERS robtarget Rt3 := [[0,0,0],[0.76,-0.45,-0.09,0.47],[1,-1,-1,0],[4329,9E+09,9E+09,9E+09,-30,9E+09]];!wobjUse\ using for Weld_3F_SE and Weld_3F_SE_L
     LOCAL PERS robtarget RT4 := [[0,-2,0],[0.3,-0.6,-0.73,0.13],[0,-2,1,1],[4312.81,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for Weld_3G_W
     LOCAL PERS robtarget RT5 := [[0,0,0],[0.45,0.76,-0.47,-0.09],[1,-1,1,0],[3833,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_NW and Weld_3F_NW_L
@@ -453,7 +453,7 @@ MODULE A0_General
             
             !correct the workObject to corrected points and move safely out of search teritory
             wobjUse.oframe.trans.x:=STwobj.oframe.trans.x;
-            wobjUse.oframe.trans.y:=STwobj.oframe.trans.y+(h-2*FirstPostT);
+            wobjUse.oframe.trans.y:=STwobj.oframe.trans.y+(h-2*t1);
             wobjUse.oframe.trans.z:=STwobj.oframe.trans.z+myPosition;
             
         ELSEIF SP=2 THEN !For SP refer to page 24 of sotware analysis handbook
