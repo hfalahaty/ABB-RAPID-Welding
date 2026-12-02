@@ -77,14 +77,23 @@ MODULE A0_General
     
     LOCAL PERS robtarget RT0 := [[0,0,0],[0.5,-0.5,-0.5,0.5],[1,-1,0,0],[3834,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for search positions and Weld_2G_H and Weld_2G_V
     LOCAL PERS robtarget RT1 := [[0,-2,0],[0.93,-0.19,-0.25,0.19],[1,-1,-1,0],[2366.25,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for Weld_3G_E
+<<<<<<< HEAD
     LOCAL PERS robtarget RT2 := [[0,0,0],[0.45,-0.76,-0.47,0.09],[0,-2,1,1],[2347,9E+09,9E+09,9E+09,-30,9E+09]];!wobjUse\ using for Weld_3F_SW and Weld_3F_SW_L
     LOCAL PERS robtarget Rt3 := [[0,0,0],[0.76,-0.45,-0.09,0.47],[1,-1,-1,0],[2094,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_SE and Weld_3F_SE_L
+=======
+    LOCAL PERS robtarget RT2 := [[0,0,0],[0.45,-0.76,-0.47,0.09],[0,-2,1,1],[4587,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_SW and Weld_3F_SW_L
+    LOCAL PERS robtarget Rt3 := [[0,0,0],[0.76,-0.45,-0.09,0.47],[1,-1,-1,0],[4334,9E+09,9E+09,9E+09,-30,9E+09]];!wobjUse\ using for Weld_3F_SE and Weld_3F_SE_L
+>>>>>>> c393264374ede1618d18c04d598d0c6b790175cd
     LOCAL PERS robtarget RT4 := [[0,-2,0],[0.3,-0.6,-0.73,0.13],[0,-2,1,1],[4312.81,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for Weld_3G_W
     LOCAL PERS robtarget RT5 := [[0,0,0],[0.45,0.76,-0.47,-0.09],[1,-1,1,0],[3837,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_NW and Weld_3F_NW_L
     LOCAL PERS robtarget RT6 := [[0,0,0],[0.76,0.45,-0.09,-0.47],[0,0,-2,0],[3834,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_NE and Weld_3F_NE_L
 
     LOCAL PERS robtarget RB1 := [[0,0,0],[0.76,-0.45,-0.09,0.47],[1,-1,-1,0],[4505,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for  Weld_ARC_N
+<<<<<<< HEAD
     LOCAL PERS robtarget RB2 := [[0,0,0],[0.3,0.86,0.07,-0.41],[1,-1,1,0],[2805,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for  Weld_ARC_S
+=======
+    LOCAL PERS robtarget RB2 := [[0,0,-6],[0.3,0.86,0.07,-0.41],[1,-1,1,0],[3755,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for  Weld_ARC_S
+>>>>>>> c393264374ede1618d18c04d598d0c6b790175cd
     
     !**************************************************************************************************************    
     !************************************************Robot DATA*****************************************************    
@@ -965,6 +974,12 @@ MODULE A0_General
         
             Movel Offs(RT0,50,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
             Movej Offs(RT2,200,0,0),v1000,z50,tWeldGun\WObj:=WobjUse;
+<<<<<<< HEAD
+=======
+        
+        PDispSet [[RTSx.trans.x,RTSz.trans.y,RTSz.trans.z] , [1,0,0,0]];
+        
+>>>>>>> c393264374ede1618d18c04d598d0c6b790175cd
             PulseDO\High\PLength:=1.5, doFeedBwd_1;
            
             !Welding side (PG3F)
@@ -1880,8 +1895,13 @@ MODULE A0_General
         !Welding
         ArcLStart p0, v300, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
         ArcLEnd p2, v300, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+<<<<<<< HEAD
         ArcLStart p0, v300, smUse, weld_2F2G_a4, fine, tWeldGun\WObj:=wobjUse;
         ArcLEnd p1, v300, smUse, weld_2F2G_a4, fine, tWeldGun\WObj:=wobjUse;
+=======
+        ArcLStart p0, v300, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+        ArcLEnd p1, v300, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+>>>>>>> c393264374ede1618d18c04d598d0c6b790175cd
        
         MoveL Offs(p0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
 
