@@ -75,16 +75,16 @@ MODULE A0_General
     
     LOCAL PERS robtarget RT:=   [[0,0,0],[0.5,-0.5,-0.5,0.5],[0,0,-1,0],[950,9E+09,9E+09,9E+09,0,9E+09]];!wRot1
     
-    LOCAL PERS robtarget RT0 := [[0,0,0],[0.5,-0.5,-0.5,0.5],[1,-1,0,0],[3834,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for search positions and Weld_2G_H and Weld_2G_V
-    LOCAL PERS robtarget RT1 := [[0,-2,0],[0.93,-0.19,-0.25,0.19],[1,-1,-1,0],[2366.25,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for Weld_3G_E
-    LOCAL PERS robtarget RT2 := [[0,0,0],[0.45,-0.76,-0.47,0.09],[0,-2,1,1],[4587,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_SW and Weld_3F_SW_L
-    LOCAL PERS robtarget Rt3 := [[0,0,0],[0.76,-0.45,-0.09,0.47],[1,-1,-1,0],[4334,9E+09,9E+09,9E+09,-30,9E+09]];!wobjUse\ using for Weld_3F_SE and Weld_3F_SE_L
-    LOCAL PERS robtarget RT4 := [[0,-2,0],[0.3,-0.6,-0.73,0.13],[0,-2,1,1],[4312.81,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for Weld_3G_W
-    LOCAL PERS robtarget RT5 := [[0,0,0],[0.45,0.76,-0.47,-0.09],[1,-1,1,0],[3837,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_NW and Weld_3F_NW_L
-    LOCAL PERS robtarget RT6 := [[0,0,0],[0.76,0.45,-0.09,-0.47],[0,0,-2,0],[3834,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_NE and Weld_3F_NE_L
+    LOCAL PERS robtarget RT0 := [[0,0,0],[0.5,-0.5,-0.5,0.5],[1,-1,0,0],[3809,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for search positions and Weld_2G_H and Weld_2G_V
+    LOCAL PERS robtarget RT1 := [[1,-2,0],[0.93,-0.19,-0.25,0.19],[1,-1,-1,0],[2116,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for Weld_3G_E
+    LOCAL PERS robtarget RT2 := [[0,0,0],[0.45,-0.76,-0.47,0.09],[0,-2,1,1],[3083,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_SW and Weld_3F_SW_L
+    LOCAL PERS robtarget Rt3 := [[0,0,0],[0.76,-0.45,-0.09,0.47],[1,-1,-1,0],[3809,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_SE and Weld_3F_SE_L
+    LOCAL PERS robtarget RT4 := [[0,-2,0],[0.19,-0.93,0.25,0.19],[0,-2,1,1],[4567,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for Weld_3G_W
+    LOCAL PERS robtarget RT5 := [[0,0,0],[0.45,0.76,-0.47,-0.09],[1,-1,1,0],[3083,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_NW and Weld_3F_NW_L
+    LOCAL PERS robtarget RT6 := [[0,0,0],[0.76,0.45,-0.09,-0.47],[0,0,-2,0],[3809,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_NE and Weld_3F_NE_L
 
-    LOCAL PERS robtarget RB1 := [[0,0,0],[0.76,-0.45,-0.09,0.47],[1,-1,-1,0],[4505,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for  Weld_ARC_N
-    LOCAL PERS robtarget RB2 := [[0,0,0],[0.3,0.86,0.07,-0.41],[1,-1,1,0],[3755,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for  Weld_ARC_S
+    LOCAL PERS robtarget RB1 := [[0,0,0],[0.76,-0.45,-0.09,0.47],[1,-1,-1,0],[4483,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for  Weld_ARC_N
+    LOCAL PERS robtarget RB2 := [[0,1,0],[0.3,0.86,0.07,-0.41],[1,-1,1,0],[3733,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for  Weld_ARC_S
     
     !**************************************************************************************************************    
     !************************************************Robot DATA*****************************************************    
@@ -829,7 +829,7 @@ MODULE A0_General
 
         IF wobjUse.oframe.trans.y<0 THEN
             RT1.trans:=[0,2,0];
-            RT1.rot:=[0.93,0.19,-0.19,0.25];
+            RT1.rot:=[0.93,0.19,-0.25,-0.19];
             RT1.robconf:=[1,-1,-1,0];
             RT1.extax:=[wobjUse.oframe.trans.z,9E+09,9E+09,9E+09,PosAn,9E+09];
             
@@ -917,7 +917,7 @@ MODULE A0_General
 
         !Set new robotTarget over new workObject and move torch 400 mm above it
         MoveJ Offs(RT0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
-        PulseDO\High\PLength:=1.5,soFeedFwd_1;
+        PulseDO\High\PLength:=2.5,soFeedFwd_1;
 
         s:=1;
         WHILE s=1 DO
@@ -938,7 +938,7 @@ MODULE A0_General
         s:=1;
         WHILE s=1 DO
             s:=5;
-            Search_1D RTSz ,Offs(RT0,0,-30,30) , Offs(RT0,0,-30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
+            Search_1D RTSz ,Offs(RT0,0,-10,30) , Offs(RT0,0,-10,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
             IF Abs(RTSz.trans.z)>3 THEN
                 TPErase;
                 TPReadFK s, "Check TCP",
@@ -1076,7 +1076,7 @@ MODULE A0_General
 
         !Set new robotTarget over new workObject and move torch 400 mm above it
         MoveJ Offs(RT0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
-        PulseDO\High\PLength:=1.5,soFeedFwd_1;
+        PulseDO\High\PLength:=2.5,soFeedFwd_1;
 
         s:=1;
         WHILE s=1 DO
@@ -1099,7 +1099,7 @@ MODULE A0_General
             s:=5;
             Movel Offs(RT0,0,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
             Movej Offs(RT0,50,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Search_1D RTSz ,Offs(RT0,0,-30,-30) , Offs(RT0,0,-30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
+            Search_1D RTSz ,Offs(RT0,0,-10,-30) , Offs(RT0,0,-10,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
             IF Abs(RTSz.trans.z)>3 THEN
                 TPErase;
                 TPReadFK s, "Check TCP",
@@ -1233,16 +1233,17 @@ MODULE A0_General
 
         !RT4:= [[-0.01,0.03,-0.04],[0.297766,-0.602984,-0.728606,0.129922],[1,-1,0,1],[5394.97,9E+09,9E+09,9E+09,0.00222879,9E+09]] ;
 
-        RT4.rot:=[0.19,0.93,0.25,-0.19];
         RT4.robconf:=[0,-2,1,1];
 
         IF wobjUse.oframe.trans.y<0 THEN
             RT0.extax:=[wobjUse.oframe.trans.z,9E+09,9E+09,9E+09,0,9E+09];
             RT4.trans:=[0,2,0];
+            RT4.rot:=[0.19,0.93,0.25,-0.19];
             RT4.extax:=[wobjUse.oframe.trans.z,9E+09,9E+09,9E+09,PosAn,9E+09];
         ELSE
             RT0.extax:=[wobjUse.oframe.trans.z+750,9E+09,9E+09,9E+09,0,9E+09];
             RT4.trans:=[0,-2,0];
+            RT4.rot:=[0.19,-0.93,0.25,0.19];
             RT4.extax:=[wobjUse.oframe.trans.z+750,9E+09,9E+09,9E+09,0,9E+09];
         ENDIF
 
@@ -1819,7 +1820,7 @@ MODULE A0_General
         
         !RB2:= [[-30.10,2.11,-1.84],[0.300226,0.859307,0.0687861,-0.40832],[1,-1,1,0],[1679.01,9E+09,9E+09,9E+09,29.999,9E+09]] ;
 
-        RB2.trans:=[0,0,0];
+        RB2.trans:=[0,1,0];
 
         IF wobjUse.oframe.trans.y<0 THEN
             RB2.extax:=[wobjUse.oframe.trans.z,9E+09,9E+09,9E+09,PosAn,9E+09];
