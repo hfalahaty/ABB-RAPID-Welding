@@ -75,7 +75,7 @@ MODULE A0_General
     
     LOCAL PERS robtarget RT:=   [[0,0,0],[0.5,-0.5,-0.5,0.5],[0,0,-1,0],[950,9E+09,9E+09,9E+09,0,9E+09]];!wRot1
     
-    LOCAL PERS robtarget RT0 := [[0,0,0],[0.5,-0.5,-0.5,0.5],[1,-1,0,0],[3809,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for search positions and Weld_2G_H and Weld_2G_V
+    LOCAL PERS robtarget RT0 := [[0,0,0],[0.5,-0.5,-0.5,0.5],[1,-1,0,0],[3817,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for search positions and Weld_2G_H and Weld_2G_V
     LOCAL PERS robtarget RT1 := [[1,-2,0],[0.93,-0.19,-0.25,0.19],[1,-1,-1,0],[2116,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for Weld_3G_E
     LOCAL PERS robtarget RT2 := [[0,0,0],[0.45,-0.76,-0.47,0.09],[0,-2,1,1],[3083,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_SW and Weld_3F_SW_L
     LOCAL PERS robtarget Rt3 := [[0,0,0],[0.76,-0.45,-0.09,0.47],[1,-1,-1,0],[3809,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_SE and Weld_3F_SE_L
@@ -443,7 +443,7 @@ MODULE A0_General
     !myPosition = coorected point coordinations comes from PosCorr function
     !SP = Search Position ( refer to page 24 of sotware analysis handbook )
     !Syntax to use: WobjN:= WobjCorr (wobjSt1, dis,sp, h,w,t1,t2,t3);
-    FUNC wobjdata WobjCorr( wobjdata STwobj, num myPosition , num sp, num h, num w, num FirstPostT, num t1,num t2, num t3, num t4)
+    FUNC wobjdata WobjCorr( wobjdata STwobj, num myPosition , num sp, num h, num w, num t0, num t1,num t2, num t3, num t4)
         
         VAR wobjdata Cwobj; 
         VAR pose myPose; 
@@ -455,41 +455,41 @@ MODULE A0_General
             !correct the workObject to corrected points and move safely out of search teritory
             wobjUse.oframe.trans.x:=STwobj.oframe.trans.x;
             wobjUse.oframe.trans.y:=STwobj.oframe.trans.y+(h-2*t1);
-            wobjUse.oframe.trans.z:=STwobj.oframe.trans.z+myPosition;
+            wobjUse.oframe.trans.z:=STwobj.oframe.trans.z+myPosition+t1-t0;
             
         ELSEIF SP=2 THEN !For SP refer to page 24 of sotware analysis handbook
         
             !correct the workObject to corrected points and move safely out of search teritory
             wobjUse.oframe.trans.x:=STwobj.oframe.trans.x;
             wobjUse.oframe.trans.y:=STwobj.oframe.trans.y+(h-2*t1);
-            wobjUse.oframe.trans.z:=STwobj.oframe.trans.z+myPosition-FirstPostT;
+            wobjUse.oframe.trans.z:=STwobj.oframe.trans.z+myPosition-t0;
             
         ELSEIF SP=3 THEN !For SP refer to page 24 of sotware analysis handbook
             
             !correct the workObject to corrected points and move safely out of search teritory
             wobjUse.oframe.trans.x:=STwobj.oframe.trans.x;
             wobjUse.oframe.trans.y:=STwobj.oframe.trans.y;
-            wobjUse.oframe.trans.z:=STwobj.oframe.trans.z+myPosition;
+            wobjUse.oframe.trans.z:=STwobj.oframe.trans.z+myPosition+t1-t0;
             
         ELSEIF SP=4 THEN !For SP refer to page 24 of sotware analysis handbook
             
             !correct the workObject to corrected points and move safely out of search teritory
             wobjUse.oframe.trans.x:=STwobj.oframe.trans.x;
             wobjUse.oframe.trans.y:=STwobj.oframe.trans.y;
-            wobjUse.oframe.trans.z:=STwobj.oframe.trans.z+myPosition-FirstPostT;
+            wobjUse.oframe.trans.z:=STwobj.oframe.trans.z+myPosition-t0;
         
         ELSEIF SP=5 THEN !For SP refer to page 24 of sotware analysis handbook
 
             !correct the workObject to corrected points and move safely out of search teritory
             wobjUse.oframe.trans.x:=STwobj.oframe.trans.x-(w-t4)/2;
             wobjUse.oframe.trans.y:=STwobj.oframe.trans.y+(h-2*t1);
-            wobjUse.oframe.trans.z:=STwobj.oframe.trans.z+myPosition-FirstPostT+t3;            
+            wobjUse.oframe.trans.z:=STwobj.oframe.trans.z+myPosition+t3-t0;            
         ELSEIF SP=6 THEN !For SP refer to page 24 of sotware analysis handbook
 
             !correct the workObject to corrected points and move safely out of search teritory
             wobjUse.oframe.trans.x:=STwobj.oframe.trans.x-(w-t4)/2;
             wobjUse.oframe.trans.y:=STwobj.oframe.trans.y;
-            wobjUse.oframe.trans.z:=STwobj.oframe.trans.z+myPosition-FirstPostT+t3;
+            wobjUse.oframe.trans.z:=STwobj.oframe.trans.z+myPosition+t3-t0;
         ENDIF
         
         Cwobj:=wobjUse;
@@ -917,7 +917,7 @@ MODULE A0_General
 
         !Set new robotTarget over new workObject and move torch 400 mm above it
         MoveJ Offs(RT0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
-        PulseDO\High\PLength:=2.5,soFeedFwd_1;
+        PulseDO\High\PLength:=1.5,soFeedFwd_1;
 
         s:=1;
         WHILE s=1 DO
@@ -938,7 +938,7 @@ MODULE A0_General
         s:=1;
         WHILE s=1 DO
             s:=5;
-            Search_1D RTSz ,Offs(RT0,0,-10,30) , Offs(RT0,0,-10,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
+            Search_1D RTSz ,Offs(RT0,0,-30,30) , Offs(RT0,0,-30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
             IF Abs(RTSz.trans.z)>3 THEN
                 TPErase;
                 TPReadFK s, "Check TCP",
@@ -1076,7 +1076,7 @@ MODULE A0_General
 
         !Set new robotTarget over new workObject and move torch 400 mm above it
         MoveJ Offs(RT0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
-        PulseDO\High\PLength:=2.5,soFeedFwd_1;
+        PulseDO\High\PLength:=1.5,soFeedFwd_1;
 
         s:=1;
         WHILE s=1 DO
@@ -1099,7 +1099,7 @@ MODULE A0_General
             s:=5;
             Movel Offs(RT0,0,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
             Movej Offs(RT0,50,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Search_1D RTSz ,Offs(RT0,0,-10,-30) , Offs(RT0,0,-10,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
+            Search_1D RTSz ,Offs(RT0,0,-30,-30) , Offs(RT0,0,-30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
             IF Abs(RTSz.trans.z)>3 THEN
                 TPErase;
                 TPReadFK s, "Check TCP",

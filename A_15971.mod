@@ -255,7 +255,7 @@ MODULE A_15971
             MoveJ Offs(p6,200,20,-50),v1000,z50,tWeldGun\WObj:=wobjUse;
             ArcLStart Offs(p6 ,5,0,0), v200, smUse, weld_2F2G_a4, fine, tWeldGun\WObj:=wobjUse;
             ArcL Offs(p6 ,0,0,0), v200, smUse, weld_2F2G_a4, fine, tWeldGun\WObj:=wobjUse;
-            ArcLEnd Offs(p6 ,-120,0,0), v200, smUse, weld_4F\Weave:=weave3F, fine, tWeldGun\WObj:=wobjUse;
+            ArcLEnd Offs(p6 ,-120,0,0), v200, smUse, weld_3F\Weave:=weave3F, fine, tWeldGun\WObj:=wobjUse;
     
         ENDIF
         
@@ -263,8 +263,8 @@ MODULE A_15971
             
         !Welding
         IF position=1 THEN
-            ArcLStart Offs(p0,2,0,-4), v200, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
-            ArcL Offs(p1,0,0,-4), v200, smUse, weld_4F\Weave:=weave3F, fine, tWeldGun\WObj:=wobjUse;
+            ArcLStart Offs(p0,2,0,-4), v200, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+            ArcL Offs(p1,0,0,-4), v200, smUse, weld_3F\Weave:=weave3F, fine, tWeldGun\WObj:=wobjUse;
             ArcC p2, p3, v500, smUse, weld_2F2G_a8, fine, tWeldGun\WObj:=wobjUse;
             ArcLEnd p5, v200, smUse, weld_2F2G_a6\Weave:=weave2F_West, fine, tWeldGun\WObj:=wobjUse;
             MoveJ Offs(p5,200,50,-50),v1000,z50,tWeldGun\WObj:=wobjUse;
@@ -283,10 +283,10 @@ MODULE A_15971
             ENDIF
             
         ELSE
-            ArcLStart offs(p0,-2,0,0), v200, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
-            ArcL offs(p0,-4,0,0), v200, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
+            ArcLStart offs(p0,-2,0,0), v200, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+            ArcL offs(p0,-4,0,0), v200, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
             !ArcLEnd offs(p0,-x+15,0,0), v200, smUse, WDtrk3pulsfall, fine, tWeldGun\WObj:=wobjUse;
-            ArcLEnd offs(p0,-x+15,0,0), v200, smUse, weld_4F\Weave:=weave3F, fine, tWeldGun\WObj:=wobjUse;
+            ArcLEnd offs(p0,-x+15,0,0), v200, smUse, weld_3F\Weave:=weave3F, fine, tWeldGun\WObj:=wobjUse;
 
             Movel Offs(p0,100,0,-20),v600,z50,tWeldGun\WObj:=wobjUse;
 
@@ -336,8 +336,8 @@ MODULE A_15971
         !Welding
         IF position=1 THEN
             ArcLStart offs(p0,0,-10,0), v200, smUse,  weld_2F2G_a3, fine, tWeldGun\WObj:=wobjUse;
-            ArcL p0, v200, smUse,  weld_4F\Weave:=weave3F, fine, tWeldGun\WObj:=wobjUse;
-            ArcL p1, v200, smUse,  weld_4F\Weave:=weave3F, fine, tWeldGun\WObj:=wobjUse;
+            ArcL p0, v200, smUse,  weld_3F\Weave:=weave3F, fine, tWeldGun\WObj:=wobjUse;
+            ArcL p1, v200, smUse,  weld_3F\Weave:=weave3F, fine, tWeldGun\WObj:=wobjUse;
             ArcC p2,p3, v500, smUse, weld_2F2G_a8, fine, tWeldGun\WObj:=wobjUse;
             ArcLEnd Offs(p4,0,0,0), v200, smUse, weld_2F2G_a3, fine, tWeldGun\WObj:=wobjUse;
             MoveJ Offs(p0,200,0,-20),v1000,z50,tWeldGun\WObj:=wobjUse;     
@@ -357,11 +357,11 @@ MODULE A_15971
             
             
         ELSE
-            ArcLStart offs(p0,5,0,0), v200, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
-            ArcL offs(p0,3,0,0), v200, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
-            ArcLEnd offs(p0,-x+22,0,0),v200, smUse, weld_4F\Weave:=weave3F, fine, tWeldGun\WObj:=wobjUse;
-            !ArcLStart offs(p0,5,0,0), v500, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
-            !ArcLEnd offs(p0,-x+22,0,0), v500, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
+            ArcLStart offs(p0,5,0,0), v200, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+            ArcL offs(p0,3,0,0), v200, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+            ArcLEnd offs(p0,-x+22,0,0),v200, smUse, weld_3F\Weave:=weave3F, fine, tWeldGun\WObj:=wobjUse;
+            !ArcLStart offs(p0,5,0,0), v500, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+            !ArcLEnd offs(p0,-x+22,0,0), v500, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
 
             Movel Offs(p0,200,100,-50),v1000,z50,tWeldGun\WObj:=wobjUse;
         ENDIF
@@ -407,11 +407,11 @@ MODULE A_15971
             ArcC p2, p3, v1000, smUse, weld_2F2G_a3, fine, tWeldGun\WObj:=wobjUse;
             ArcLEnd p4, v200, smUse, weld_2F2G_a6\Weave:=weave2F_East, fine, tWeldGun\WObj:=wobjUse;
         ELSE
-            ArcLStart offs(p0,-2,-2,0), v200, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
-            ArcL offs(p0,0,0,0), v200, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
-            ArcLEnd offs(p0,-x+15,-2,0), v200, smUse, weld_4F\Weave:=weave3F, fine, tWeldGun\WObj:=wobjUse;
-            !ArcLStart offs(p0,-2,-2,2), v500, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
-            !ArcLEnd offs(p0,-x+15,-2,2), v500, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
+            ArcLStart offs(p0,-2,-2,0), v200, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+            ArcL offs(p0,0,0,0), v200, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+            ArcLEnd offs(p0,-x+15,-2,0), v200, smUse, weld_3F\Weave:=weave3F, fine, tWeldGun\WObj:=wobjUse;
+            !ArcLStart offs(p0,-2,-2,2), v500, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+            !ArcLEnd offs(p0,-x+15,-2,2), v500, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
 
             !Movel Offs(p0,100,0,20),v1000,z50,tWeldGun\WObj:=wobjUse;
 
@@ -461,11 +461,11 @@ MODULE A_15971
             ArcL offs(p4,0,0,0), v200, smUse, weld_2F2G_a3, fine, tWeldGun\WObj:=wobjUse;
             ArcLEnd p4, v200, smUse, weld_2F2G_a6\Weave:=weave2F_East, fine, tWeldGun\WObj:=wobjUse;            
         ELSE
-            ArcLStart offs(p0,0,0,0), v200, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
-            ArcL offs(p0,-2,0,0), v200, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
-            ArcLEnd offs(p0,-x+15,0,0), v200, smUse, weld_4F\Weave:=weave3F, fine, tWeldGun\WObj:=wobjUse;
-            !ArcLStart offs(p0,0,0,1), v500, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
-            !ArcLEnd offs(p0,-x+15,0,1), v500, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
+            ArcLStart offs(p0,0,0,0), v200, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+            ArcL offs(p0,-2,0,0), v200, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+            ArcLEnd offs(p0,-x+15,0,0), v200, smUse, weld_3F\Weave:=weave3F, fine, tWeldGun\WObj:=wobjUse;
+            !ArcLStart offs(p0,0,0,1), v500, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+            !ArcLEnd offs(p0,-x+15,0,1), v500, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
 
             Movel Offs(p0,100,0,50),v1000,z50,tWeldGun\WObj:=wobjUse;
 

@@ -337,7 +337,7 @@ MODULE A_15499_29_Railing_ST2_LS
         
         dx:=60;
         dy:=-(h-2*t1)/2;
-        dz:=ds+t1;
+        dz:=ds;
         RefT.trans.x:=dx+fdxST2;
         RefT.trans.y:=dy+fdyST2;
         RefT.trans.z:=dz+fdzST2;
@@ -443,9 +443,9 @@ MODULE A_15499_29_Railing_ST2_LS
         weldCorner 1, Odp{1},CorrPT{1},2;
        
         !Top Second Post weld up to (n1-1)th Post
-        !FOR i FROM 2 TO n1-1 DO
-            !weldCorner 2,Odp{i},CorrPT{i},1;
-        !ENDFOR
+        FOR i FROM 2 TO n1-1 DO
+            weldCorner 2,Odp{i},CorrPT{i},1;
+        ENDFOR
 
         !Top last Post weld
         weldCorner 3, Odp{n1},CorrPT{n1},2;
@@ -474,9 +474,9 @@ MODULE A_15499_29_Railing_ST2_LS
         weldCorner 7,Odp{1},CorrPB{1},3;
 
         !Bottom Second Post weld up to (n1-1)th Post
-        !FOR i FROM 2 TO n1-1 DO
-            !weldCorner 5,Odp{i},CorrPB{i},3;
-        !ENDFOR
+        FOR i FROM 2 TO n1-1 DO
+            weldCorner 5,Odp{i},CorrPB{i},3;
+        ENDFOR
 
         !Top last Post weld
         weldCorner 6, Odp{n1},CorrPB{n1},4;
@@ -517,12 +517,12 @@ MODULE A_15499_29_Railing_ST2_LS
         Weld_2G_H WobjN,OdP{1},CorrPT{1},"RT",t1;
 
         !Top Second Post weld up to (n1-1)th Post
-        !FOR i FROM 2 TO n1-1 DO
-            !WobjN:=wobjST2;
-            !WobjN.oframe.trans.y:= WobjN.oframe.trans.y+h-2*t1;
-            !WobjN.oframe.trans:= WobjN.oframe.trans+CorrPT{i};
-            !Weld_2G_H WobjN,OdP{i},CorrPT{i},"MT",t1;
-        !ENDFOR
+        FOR i FROM 2 TO n1-1 DO
+            WobjN:=wobjST2;
+            WobjN.oframe.trans.y:= WobjN.oframe.trans.y+h-2*t1;
+            WobjN.oframe.trans:= WobjN.oframe.trans+CorrPT{i};
+            Weld_2G_H WobjN,OdP{i},CorrPT{i},"MT",t1;
+        ENDFOR
 
         !Top last Post weld
         WobjN:=wobjST2;
@@ -554,12 +554,12 @@ MODULE A_15499_29_Railing_ST2_LS
         Weld_2G_v WobjN,OdP{1},CorrPT{1},"LB",t1;
         
         !Bottom Second Post weld up to (n1-1)th Post
-        !FOR i FROM 2 TO n1-1 DO
-            !WobjN:=wobjST2;
-            !WobjN.oframe.trans:= WobjN.oframe.trans+CorrPB{i};
-            !Weld_2G_v WobjN,OdP{i},CorrPB{i},"RB",t1;
-            !Weld_2G_v WobjN,OdP{i},CorrPB{i},"LB",t1;
-        !ENDFOR
+        FOR i FROM 2 TO n1-1 DO
+            WobjN:=wobjST2;
+            WobjN.oframe.trans:= WobjN.oframe.trans+CorrPB{i};
+            Weld_2G_v WobjN,OdP{i},CorrPB{i},"RB",t1;
+            Weld_2G_v WobjN,OdP{i},CorrPB{i},"LB",t1;
+        ENDFOR
 
         !Bottom last Post weld
         WobjN:=wobjST2;

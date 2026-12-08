@@ -341,7 +341,7 @@ MODULE A_15936_1_Railing_ST1_LL_FP
         
         dx:=60;
         dy:=-(h-2*t1)/2;
-        dz:=ds+t1;
+        dz:=ds;
         RefT.trans.x:=dx+fdxSt1;
         RefT.trans.y:=dy+fdySt1;
         RefT.trans.z:=dz+fdzSt1;
@@ -720,14 +720,14 @@ MODULE A_15936_1_Railing_ST1_LL_FP
         
         !store the correctposition of top Posts
         FOR i FROM 1 TO n1-1 DO             
-            CorrPT{i}:=PosCorr(wobjSt1,Odp{i},1,0, h,w,t1,t2,t3,t4)+[0,0,Odp{i}];         
+            CorrPT{i}:=PosCorr(wobjSt1,Odp{i},1,0, h,w,t1,t1,t2,t3,t4)+[0,0,Odp{i}];         
         ENDFOR
         
-        CorrPT{n1}:=PosCorr(wobjSt1,odp{n1},2,0, h,w,t1,t2,t3,t4)+[0,0,Odp{n1}];         
+        CorrPT{n1}:=PosCorr(wobjSt1,odp{n1},2,0, h,w,t1,t1,t2,t3,t4)+[0,0,Odp{n1}];         
 
         !store the correctposition of top balusters
         FOR i FROM 1 TO n2 DO
-            CorrBT{i}:=PosCorr(wobjSt1,OdB{i},5,0, h,w,t1,t2,t3,t4)+[0,0,OdB{i}];       
+            CorrBT{i}:=PosCorr(wobjSt1,OdB{i},5,0, h,w,t1,t1,t2,t3,t4)+[0,0,OdB{i}];       
         ENDFOR
         
         MoveJ Offs(overSt1,0,0,0), v1000, z50, tWeldGun\WObj:=wRot1;            
@@ -743,14 +743,14 @@ MODULE A_15936_1_Railing_ST1_LL_FP
 
         !store the correctposition of Bottom Posts
         FOR i FROM 1 TO n1-1 DO
-            CorrPB{i}:=PosCorr(wobjSt1,Odp{i},3,0, h,w,t1,t2,t3,t4)+[0,0,Odp{i}];         
+            CorrPB{i}:=PosCorr(wobjSt1,Odp{i},3,0, h,w,t1,t1,t2,t3,t4)+[0,0,Odp{i}];         
         ENDFOR
         
-        CorrPB{n1}:=PosCorr(wobjSt1,odp{n1},4,0, h,w,t1,t2,t3,t4)+[0,0,Odp{n1}];        
+        CorrPB{n1}:=PosCorr(wobjSt1,odp{n1},4,0, h,w,t2,t1,t2,t3,t4)+[0,0,Odp{n1}];        
 
         !store the correctposition of bottom balusters
         FOR i FROM 1 TO n2 DO
-            CorrBB{i}:=PosCorr(wobjSt1,OdB{i},6,0, h,w,t1,t2,t3,t4)+[0,0,OdB{i}];       
+            CorrBB{i}:=PosCorr(wobjSt1,OdB{i},6,0, h,w,t1,t1,t2,t3,t4)+[0,0,OdB{i}];       
         ENDFOR
         
         MoveJ Offs(overSt1,0,0,0), v1000, z50, tWeldGun\WObj:=wRot1;

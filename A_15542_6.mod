@@ -86,10 +86,10 @@ MODULE A_15542_6
     !**************************************************************************************************************    
 
     !******************************************   Straight    **********************************************    
-    LOCAL PERS robtarget RT2F1 := [[0,0,0],[0.31,0.87,-0.14,-0.37],[1,-1,0,0],[1517,9E+09,9E+09,9E+09,0.00894448,9E+09]];!wobjUse\ using for Weld_4f_1
-    LOCAL PERS robtarget RT2F2 := [[0,0,0],[0.79,0.05,-0.49,0.37],[0,0,0,1],[3062,9E+09,9E+09,9E+09,0.00130676,9E+09]];!wobjUse\ using for Weld_4f_1
-    LOCAL PERS robtarget RT2F3 := [[0,0,0],[0.31,-0.87,-0.14,0.37],[1,-1,0,0],[1527,9E+09,9E+09,9E+09,0.00155994,9E+09]];!wobjUse\ using for Weld_4f_1
-    LOCAL PERS robtarget RT2F4 := [[0,0,0],[0.05,0.79,0.37,-0.49],[0,0,0,1],[1727,9E+09,9E+09,9E+09,0.00130676,9E+09]];!wobjUse\ using for Weld_4f_1
+    LOCAL PERS robtarget RT2F1 := [[0,0,0],[0.31,0.87,-0.14,-0.37],[1,-1,0,0],[1517,9E+09,9E+09,9E+09,0.00894448,9E+09]];!wobjUse\ using for weld_Baluster
+    LOCAL PERS robtarget RT2F2 := [[0,0,0],[0.79,0.05,-0.49,0.37],[0,0,0,1],[3062,9E+09,9E+09,9E+09,0.00130676,9E+09]];!wobjUse\ using for weld_Baluster
+    LOCAL PERS robtarget RT2F3 := [[0,0,0],[0.31,-0.87,-0.14,0.37],[1,-1,0,0],[1527,9E+09,9E+09,9E+09,0.00155994,9E+09]];!wobjUse\ using for weld_Baluster
+    LOCAL PERS robtarget RT2F4 := [[0,0,0],[0.05,0.79,0.37,-0.49],[0,0,0,1],[1727,9E+09,9E+09,9E+09,0.00130676,9E+09]];!wobjUse\ using for weld_Baluster
 
     LOCAL PERS robtarget RC0 := [[0,0,0],[0.43,-0.43,-0.56,0.56],[0,-1,0,1],[2631,9E+09,9E+09,9E+09,20,9E+09]];!wobjUse\ using for Weld_3G_E
     LOCAL PERS robtarget RC1 := [[0,0,0],[0.94,-0.08,-0.21,0.24],[1,-1,0,0],[1433,9E+09,9E+09,9E+09,40,9E+09]];!wobjUse\ using for Weld_3F_SW and Weld_3F_SW_L
@@ -392,8 +392,8 @@ MODULE A_15542_6
 !        p0:=Offs(RT2F3,0,-30,0); !correct position of wire end, aimed to (baluster's center-1)
 !        Movej Offs(p0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
 !        !Welding
-!        ArcLStart Offs(p0,-2,0,0), v150, smUse, weld_4F_1, fine, tWeldGun\WObj:=wobjUse;
-!        ArcLEnd Offs(p0,-43,0,0), v150, smUse, weld_4F_1, fine, tWeldGun\WObj:=wobjUse;
+!        ArcLStart Offs(p0,-2,0,0), v150, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
+!        ArcLEnd Offs(p0,-43,0,0), v150, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
 !        Movel Offs(p0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
 
         p0:=offs(RT0,0,30,0); !correct position of wire end, aimed to (baluster's center-1)
@@ -410,8 +410,8 @@ MODULE A_15542_6
         p0:=Offs(RT2F4,0,30,0); !correct position of wire end, aimed to (baluster's center-1)
         Movej Offs(p0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
         !Welding
-        ArcLStart Offs(p0,2,4,0), v150, smUse, weld_4F_1\Weave:=weavePG3F_O, fine, tWeldGun\WObj:=wobjUse;
-        ArcLEnd Offs(p0,-45,4,0), v150, smUse, weld_4F_1\Weave:=weavePG3F_O, fine, tWeldGun\WObj:=wobjUse;
+        ArcLStart Offs(p0,2,4,0), v150, smUse, weld_Baluster\Weave:=weavePG3F_O, fine, tWeldGun\WObj:=wobjUse;
+        ArcLEnd Offs(p0,-45,4,0), v150, smUse, weld_Baluster\Weave:=weavePG3F_O, fine, tWeldGun\WObj:=wobjUse;
         Movel Offs(p0,100,2,0),v1000,z50,tWeldGun\WObj:=wobjUse;        
 
         !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
@@ -428,8 +428,8 @@ MODULE A_15542_6
 !        p0:=Offs(RT2F3,0,-30,0); !correct position of wire end, aimed to (baluster's center-1)
 !        Movej Offs(p0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
 !        !Welding
-!        ArcLStart Offs(p0,-2,0,0), v150, smUse, weld_4F_1, fine, tWeldGun\WObj:=wobjUse;
-!        ArcLEnd Offs(p0,-43,0,0), v150, smUse, weld_4F_1, fine, tWeldGun\WObj:=wobjUse;
+!        ArcLStart Offs(p0,-2,0,0), v150, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
+!        ArcLEnd Offs(p0,-43,0,0), v150, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
 !        Movel Offs(p0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
 
         p0:=offs(RT0,0,30,0); !correct position of wire end, aimed to (baluster's center-1)
@@ -447,8 +447,8 @@ MODULE A_15542_6
         !p0:=RT0H; !correct position of wire end, aimed to (baluster's center-1)
         Movej Offs(p0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
         !Welding
-        ArcLStart Offs(p0,-2,-5,-2), v150, smUse, weld_4F\Weave:=weavePG3F, fine, tWeldGun\WObj:=wobjUse;
-        ArcLEnd Offs(p0,-45,-5,-2), v150, smUse, weld_4F\Weave:=weavePG3F, fine, tWeldGun\WObj:=wobjUse;
+        ArcLStart Offs(p0,-2,-5,-2), v150, smUse, weld_3F\Weave:=weavePG3F, fine, tWeldGun\WObj:=wobjUse;
+        ArcLEnd Offs(p0,-45,-5,-2), v150, smUse, weld_3F\Weave:=weavePG3F, fine, tWeldGun\WObj:=wobjUse;
         Movel Offs(p0,100,2,0),v1000,z50,tWeldGun\WObj:=wobjUse;        
 
         !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
@@ -465,8 +465,8 @@ MODULE A_15542_6
 !        p0:=Offs(RT2F1,0,-30,0); !correct position of wire end, aimed to (baluster's center-1)
 !        Movej Offs(p0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
 !        !Welding
-!        ArcLStart Offs(p0,-2,0,0), v150, smUse, weld_4F_1, fine, tWeldGun\WObj:=wobjUse;
-!        ArcLEnd Offs(p0,-43,0,0), v150, smUse, weld_4F_1, fine, tWeldGun\WObj:=wobjUse;
+!        ArcLStart Offs(p0,-2,0,0), v150, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
+!        ArcLEnd Offs(p0,-43,0,0), v150, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
 !        Movel Offs(p0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
 
         p0:=offs(RT0,-5,0,0); !correct position of wire end, aimed to (baluster's center-1)
@@ -483,8 +483,8 @@ MODULE A_15542_6
         p0:=Offs(RT2F2,0,0,0); !correct position of wire end, aimed to (baluster's center-1)
         Movej Offs(p0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
         !Welding
-        ArcLStart Offs(p0,2,3,-1), v150, smUse, weld_4F_1\Weave:=weavePG3F_O, fine, tWeldGun\WObj:=wobjUse;
-        ArcLEnd Offs(p0,-45,3,-1), v150, smUse, weld_4F_1\Weave:=weavePG3F_O, fine, tWeldGun\WObj:=wobjUse;
+        ArcLStart Offs(p0,2,3,-1), v150, smUse, weld_Baluster\Weave:=weavePG3F_O, fine, tWeldGun\WObj:=wobjUse;
+        ArcLEnd Offs(p0,-45,3,-1), v150, smUse, weld_Baluster\Weave:=weavePG3F_O, fine, tWeldGun\WObj:=wobjUse;
         Movel Offs(p0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
     
         !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
@@ -501,8 +501,8 @@ MODULE A_15542_6
 !        p0:=Offs(RT2F1,0,-30,0); !correct position of wire end, aimed to (baluster's center-1)
 !        Movej Offs(p0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
 !        !Welding
-!        ArcLStart Offs(p0,-2,0,0), v150, smUse, weld_4F_1, fine, tWeldGun\WObj:=wobjUse;
-!        ArcLEnd Offs(p0,-43,0,0), v150, smUse, weld_4F_1, fine, tWeldGun\WObj:=wobjUse;
+!        ArcLStart Offs(p0,-2,0,0), v150, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
+!        ArcLEnd Offs(p0,-43,0,0), v150, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
 !        Movel Offs(p0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
 
         p0:=offs(RT0,0,30,0); !correct position of wire end, aimed to (baluster's center-1)
@@ -519,8 +519,8 @@ MODULE A_15542_6
         p0:=offs(RT0H,0,30,0); !correct position of wire end, aimed to (baluster's center-1)
         Movej Offs(p0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
         !Welding
-        ArcLStart Offs(p0,-2,-5,2), v150, smUse, weld_4F\Weave:=weavePG3F, fine, tWeldGun\WObj:=wobjUse;
-        ArcLEnd Offs(p0,-45,-5,2), v150, smUse, weld_4F\Weave:=weavePG3F, fine, tWeldGun\WObj:=wobjUse;
+        ArcLStart Offs(p0,-2,-5,2), v150, smUse, weld_3F\Weave:=weavePG3F, fine, tWeldGun\WObj:=wobjUse;
+        ArcLEnd Offs(p0,-45,-5,2), v150, smUse, weld_3F\Weave:=weavePG3F, fine, tWeldGun\WObj:=wobjUse;
         Movel Offs(p0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
     
         !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!

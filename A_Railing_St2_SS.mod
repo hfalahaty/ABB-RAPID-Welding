@@ -1477,8 +1477,8 @@ MODULE A_Railing_St2_SS
         MoveJ Offs(p0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
         
         !Welding
-        ArcLStart p0, v150, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
-        ArcCEnd p2, p3, v150, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
+        ArcLStart p0, v150, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+        ArcCEnd p2, p3, v150, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
 
         !Over weld position
         MoveL Offs(p0,50,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
@@ -1492,8 +1492,8 @@ MODULE A_Railing_St2_SS
         MoveJ Offs(p0,50,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
         
         !Welding
-        ArcLStart p0, v150, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
-        ArcCEnd p1, p4, v150, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
+        ArcLStart p0, v150, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+        ArcCEnd p1, p4, v150, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
 
         !Over weld position
         MoveL Offs(p0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
@@ -1536,8 +1536,8 @@ MODULE A_Railing_St2_SS
         MoveJ Offs(p0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
 
         !Welding
-        ArcLStart p0, v150, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
-        ArcCEnd p1,p4, v150, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
+        ArcLStart p0, v150, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+        ArcCEnd p1,p4, v150, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
         MoveL Offs(p0,50,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
         
         RB2.rot:=[0.75,0.54,-0.21,-0.28];
@@ -1552,8 +1552,8 @@ MODULE A_Railing_St2_SS
         MoveJ Offs(p0,50,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
         
         !Welding
-        ArcLStart p0, v150, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
-        ArcCEnd p2,p3, v150, smUse, weld_4F, fine, tWeldGun\WObj:=wobjUse;
+        ArcLStart p0, v150, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
+        ArcCEnd p2,p3, v150, smUse, weld_3F, fine, tWeldGun\WObj:=wobjUse;
         MoveL Offs(p0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
 
         PDispOff;
