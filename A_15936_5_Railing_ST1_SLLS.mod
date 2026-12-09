@@ -453,7 +453,7 @@ MODULE A_15936_5_Railing_ST1_SLLS
         !top side of Balusters welding
         FOR i FROM 1 TO n2 DO
             WobjN:=WobjCorr (wobjSt1,OdB{i},5,h,w,t1,t1,t2,t3,t4);
-            Weld_Bal_N WobjN,OdB{i},CorrBT{i},t3,t4;
+            Weld_ARC_N WobjN,OdB{i},CorrBT{i};
         ENDFOR
 
         !Move to other side
@@ -484,7 +484,7 @@ MODULE A_15936_5_Railing_ST1_SLLS
         !Bottom side of Balusters welding
         FOR i FROM 1 TO n2 DO
             WobjN:=WobjCorr (wobjSt1,OdB{i},6,h,w,t1,t1,t2,t3,t4);
-            Weld_Bal_S WobjN,OdB{i},CorrBB{i},t3,t4;
+            Weld_ARC_S WobjN,OdB{i},CorrBB{i};
         ENDFOR
 
         SetDO doExhaustStn1,0;
@@ -504,7 +504,7 @@ MODULE A_15936_5_Railing_ST1_SLLS
         VAR pose PoseOffs;
 
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-        dx:=60+40;
+        dx:=60+10;
         wobjSt1.oframe.trans:=wRot1.oframe.trans+[dx,dy,dz];
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
         
@@ -533,7 +533,7 @@ MODULE A_15936_5_Railing_ST1_SLLS
         !Top side of Balusters welding
         FOR i FROM 1 TO n2 DO
             WobjN:=WobjCorr (wobjSt1,OdB{i},5,h,w,t1,t1,t2,t3,t4);
-            Weld_Bal_N WobjN,OdB{i},CorrBT{i},t3,t4;
+            Weld_ARC_N WobjN,OdB{i},CorrBT{i};
         ENDFOR
         MoveJ Offs(overST1,0,h/2,0), v1000, z50, tWeldGun\WObj:=wRot1;                
 
@@ -562,7 +562,7 @@ MODULE A_15936_5_Railing_ST1_SLLS
         !Bottom side of Balusters welding
         FOR i FROM 1 TO n2 DO
             WobjN:=WobjCorr (wobjSt1,OdB{i},6,h,w,t1,t1,t2,t3,t4);
-            Weld_Bal_S WobjN,OdB{i},CorrBB{i},t3,t4;
+            Weld_ARC_S WobjN,OdB{i},CorrBB{i};
         ENDFOR
 
         !Move to other side
@@ -595,7 +595,6 @@ MODULE A_15936_5_Railing_ST1_SLLS
             
         ELSEIF cornerPositionNumber=3 THEN
             
-            WobjN.oframe.trans.Z:= WobjN.oframe.trans.Z-t1;
             Weld_3F_SE WobjN,OdP,CorrP,w;
 
             WobjN.oframe.trans.Z:= WobjN.oframe.trans.Z+t1;
@@ -633,10 +632,9 @@ MODULE A_15936_5_Railing_ST1_SLLS
         
         ELSEIF cornerPositionNumber=6 THEN
             
-            WobjN.oframe.trans.Z:= WobjN.oframe.trans.Z-t1;
             Weld_3F_NE WobjN,OdP,CorrP,w;
-            Weld_3F_SE WobjN,OdP,CorrP,w;
-            Weld_2G_V WobjN,OdP,CorrP,"RB",t1;
+!            Weld_3F_SE WobjN,OdP,CorrP,w;
+            Weld_2G_V WobjN,OdP,CorrP,"OvB",t1;
             
         ELSEIF cornerPositionNumber=7 THEN
             

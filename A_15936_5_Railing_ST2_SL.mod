@@ -330,16 +330,16 @@ MODULE A_15936_5_Railing_ST2_SL
         dy:=-(h-2*t1)/2;
         dz:=ds;
         
-        SetWobjUse wRot1,dx,dy,dz;
+        SetWobjUse wRot2,dx,dy,dz;
         wobjSt2:=wobjUse;
         wobjSt2.oframe.trans:=wRot2.oframe.trans+[dx,dy,dz];
         
-        StartStn1;
+        StartStn2;
 
         MoveJ safeSt2_0, v1000, z50, tWeldGun\WObj:=wobj0;
         MoveJ overSt2, v1000, z50, tWeldGun\WObj:=wRot2;
         
-        RT0.extax.eax_a:=wRot1.oframe.trans.z+ds+500;        
+        RT0.extax.eax_a:=wRot2.oframe.trans.z+ds+500;        
         MoveJ Offs(RT0,10,0,0), v1000, fine, tWeldGun\WObj:=wobjSt2;
         WaitTime 5;
         
@@ -444,7 +444,7 @@ MODULE A_15936_5_Railing_ST2_SL
         !top side of Balusters welding
         FOR i FROM 1 TO n2 DO
             WobjN:=WobjCorr (wobjSt2,OdB{i},5,h,w,t1,t1,t2,t3,t4);
-            Weld_Bal_N WobjN,OdB{i},CorrBT{i},t3,t4;
+            Weld_ARC_N WobjN,OdB{i},CorrBT{i};
         ENDFOR
 
         !Move to other side
@@ -467,7 +467,7 @@ MODULE A_15936_5_Railing_ST2_SL
         !Bottom side of Balusters welding
         FOR i FROM 1 TO n2 DO
             WobjN:=WobjCorr (wobjSt2,OdB{i},6,h,w,t1,t1,t2,t3,t4);
-            Weld_Bal_S WobjN,OdB{i},CorrBB{i},t3,t4;
+            Weld_ARC_S WobjN,OdB{i},CorrBB{i};
         ENDFOR
 
         SetDO doExhaustStn2,0;
@@ -486,7 +486,7 @@ MODULE A_15936_5_Railing_ST2_SL
         VAR pose PoseOffs;
 
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-        dx:=60;
+        dx:=60+10;
         wobjSt2.oframe.trans:=wRot2.oframe.trans+[dx,dy,dz];
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
         
@@ -507,7 +507,7 @@ MODULE A_15936_5_Railing_ST2_SL
         !Top side of Balusters welding
         FOR i FROM 1 TO n2 DO
             WobjN:=WobjCorr (wobjSt2,OdB{i},5,h,w,t1,t1,t2,t3,t4);
-            Weld_Bal_N WobjN,OdB{i},CorrBT{i},t3,t4;
+            Weld_ARC_N WobjN,OdB{i},CorrBT{i};
         ENDFOR
         MoveJ Offs(overST2,0,h/2,0), v1000, z50, tWeldGun\WObj:=wRot2;                
 
@@ -530,7 +530,7 @@ MODULE A_15936_5_Railing_ST2_SL
         !Bottom side of Balusters welding
         FOR i FROM 1 TO n2 DO
             WobjN:=WobjCorr (wobjSt2,OdB{i},6,h,w,t1,t1,t2,t3,t4);
-            Weld_Bal_S WobjN,OdB{i},CorrBB{i},t3,t4;
+            Weld_ARC_S WobjN,OdB{i},CorrBB{i};
         ENDFOR
 
         !Move to other side
@@ -564,7 +564,6 @@ MODULE A_15936_5_Railing_ST2_SL
             
         ELSEIF cornerPositionNumber=3 THEN
             
-            WobjN.oframe.trans.Z:= WobjN.oframe.trans.Z-t1;
             Weld_3F_SE WobjN,OdP,CorrP,w;
 
             WobjN.oframe.trans.Z:= WobjN.oframe.trans.Z+t1;
@@ -602,10 +601,9 @@ MODULE A_15936_5_Railing_ST2_SL
         
         ELSEIF cornerPositionNumber=6 THEN
             
-            WobjN.oframe.trans.Z:= WobjN.oframe.trans.Z-t1;
             Weld_3F_NE WobjN,OdP,CorrP,w;
-            Weld_3F_SE WobjN,OdP,CorrP,w;
-            Weld_2G_V WobjN,OdP,CorrP,"RB",t1;
+!            Weld_3F_SE WobjN,OdP,CorrP,w;
+            Weld_2G_V WobjN,OdP,CorrP,"OvB",t1;
             
         ELSEIF cornerPositionNumber=7 THEN
             
