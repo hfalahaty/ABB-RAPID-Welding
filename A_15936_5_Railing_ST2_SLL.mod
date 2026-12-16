@@ -17,67 +17,67 @@ MODULE A_15936_5_Railing_ST2_SLL
     !**************************************************************************************************************      
     
     !Total Height of railing (From backside of top rail to backside of bottom rail)
-    LOCAL PERS num Th:=1113;
+    LOCAL PERS num Th:=1200;
 
     !Height of railing (From backside of top rail to backside of bottom rail)
-    LOCAL PERS num h:=1034;
+    LOCAL PERS num h:=1160;
     
     !Total lengh of railing (back to back)
-    LOCAL PERS num l:=2212;
+    LOCAL PERS num l:=2310;
 
     !Final width of railing (Normally width of top rail)
     LOCAL PERS num w:=50;
     
     !Number of Posts
-    LOCAL PERS num n1:=4;
+    LOCAL PERS num n1:=3;
     
     !Number of Balusters
-    LOCAL PERS num n2:=21;
+    LOCAL PERS num n2:=22;
     
     !Distance Between <<!!***Right SIDE***!!>> of first post scabilon and disk surface
-    LOCAL PERS num ds:=1629;   
+    LOCAL PERS num ds:=861;   
 
     !Distance between balusters
     LOCAL PERS num d1:=85;
     
     !Flatbars thicknes (Top rail, Bottom rail, Posts)
-    LOCAL PERS num t1:=8;
+    LOCAL PERS num t1:=10;
 
     !Angle profil thicknes
     LOCAL PERS num t2:=3;
 
     !Balusters width (Roundbar diameter, Pipe width)
-    LOCAL PERS num t3:=8;
+    LOCAL PERS num t3:=12;
 
     !Balusters Height (Roundbar diameter, Pipe width)
-    LOCAL PERS num t4:=30;
+    LOCAL PERS num t4:=12;
 
     !Ordinate Dimensions of railing's Posts (abreviated as odP)
     !Put origin on right side of railing then dimention for first internal edge after that all right side of railing's post to the end
     !Refer to page 10 of <<Railing code analysis>>
-    LOCAL PERS num OdP{5}:=[0,737,1467,2204,0];
+    LOCAL PERS num OdP{5}:=[0,1150,2300,2204,0];
     
     !Corrected top position of Railing posts (abreviated as CorrPT)
-    LOCAL PERS pos CorrPT{5}:=[[1.36216,-3.20632,-4.08688],[4.78611,-0.871084,733.887],[1.21496,1.58463,1465.5],[-0.736824,3.12614,2196.83],[0,0,0]];
+    LOCAL PERS pos CorrPT{5}:=[[-2.16403,-1.79,-2.5804],[-1.44255,-2.43325,1147.51],[-2.5801,-2.3666,2294.79],[-0.736824,3.12614,2196.83],[0,0,0]];
     
     !Corrected Bottom position of Railing posts (abreviated as CorrPB)
-    LOCAL PERS pos CorrPB{5}:=[[-4.80902,-1.02467,1.60296],[-2.53574,1.05087,744.065],[-2.57674,3.5512,1471.68],[-2.32965,5.4397,2200.39],[0,0,0]];
+    LOCAL PERS pos CorrPB{5}:=[[1.03983,-2.03317,-1.60881],[1.86628,-1.13098,1147.76],[1.38836,0.0818927,2296.25],[-2.32965,5.4397,2200.39],[0,0,0]];
     
     !Ordinate Dimensions of Balusters (abreviated as odB)
     !Put origin on right side of railing then dimention for first internal edge after that all right side of railing's post to the end
     !Refer to page 10 of <<Railing code analysis>>
-    LOCAL PERS num OdB{50}:=  [92,184,276,369,461,553,645,828,920,1011
-                        ,1102,1193,1285,1376,1559,1651,1743,1836,1928,2020
-                        ,2112,1893,1980,2066,2153,2610,2704,2729.3,2820.4,2911.6
+    LOCAL PERS num OdB{50}:=  [94,190,286,382,478,574,670,766,862,958
+                        ,1054,1244,1340,1436,1532,1628,1724,1820,1916,2012
+                        ,2108,2204,1980,2066,2153,2610,2704,2729.3,2820.4,2911.6
                         ,3002.7,3093.9,3185,3276.1,3367.3,3458.4,3549.6,3640.7,3731.9,0
                         ,0,0,0,0,0,0,0,0,0,0];
 
     !Corrected top position of Balusters (abreviated as CorrBT)
-    LOCAL PERS pos CorrBT{50}:=[[3.00179,-2.2902,86.2061],[3.66138,-1.63284,177.642],[4.23871,-1.55433,267.454],[3.74006,-0.988577,359.636],[4.30334,-0.746665,456.247]
-                        ,[3.577,-0.908129,546.546],[5.01045,-0.989288,639.44],[5.8875,-0.746169,821.701],[5.72172,-0.346059,913.942],[5.63112,0.132496,1003.88]
-                        ,[6.03979,0.541292,1093.84],[5.2272,1.02234,1186.05],[4.67685,1.18324,1278.45],[5.54106,1.02332,1367.93],[3.70923,1.67326,1550.94]
-                        ,[2.69187,1.59424,1643.19],[3.01371,2.00054,1736.95],[2.26503,2.3208,1826.97],[0.844713,2.32184,1920.5],[0.272583,2.64738,2011.85]
-                        ,[0.271282,3.1348,2104.65],[3.18213,1.84363,1889.99],[2.61293,1.75866,1977.16],[3.56377,1.76084,2061.23],[2.03495,1.35919,2152.74]
+    LOCAL PERS pos CorrBT{50}:=[[2.78246,-1.88432,84.5541],[1.57659,-1.88299,178.72],[4.14899,-1.88388,279.779],[2.37625,-1.96571,376.019],[1.97256,-2.12523,470.659]
+                        ,[2.21552,-2.12558,567.618],[3.25548,-2.20649,665.072],[0.898755,-2.20645,762.777],[3.98994,-2.20413,858.541],[-0.041831,-2.2866,951.3]
+                        ,[1.56114,-2.12408,1052.4],[0.0304193,-2.36424,1243.61],[2.53773,-2.52205,1343.03],[2.13712,-2.52259,1438.56],[0.781144,-2.51982,1535.02]
+                        ,[0.846462,-1.80236,1628.67],[2.85883,-2.44257,1724.43],[0.754375,-2.44373,1819.53],[1.66149,-2.44306,1920.68],[0.14172,-2.44423,2016.14]
+                        ,[1.44162,-2.20649,2115.19],[1.66015,-2.28786,2208.45],[2.61293,1.75866,1977.16],[3.56377,1.76084,2061.23],[2.03495,1.35919,2152.74]
                         ,[0,0,0],[0,0,0],[0,0,0],[0,0,0],[0,0,0]
                         ,[0,0,0],[0,0,0],[0,0,0],[0,0,0],[0,0,0]
                         ,[0,0,0],[0,0,0],[0,0,0],[0,0,0],[0,0,0]
@@ -85,11 +85,11 @@ MODULE A_15936_5_Railing_ST2_SLL
                         ,[0,0,0],[0,0,0],[0,0,0],[0,0,0],[0,0,0]];
 
     !Corrected bottom position of Balusters (abreviated as CorrBB)
-    LOCAL PERS pos CorrBB{50}:=[[-2.48352,-0.0175305,87.218],[-2.70692,0.558453,180.613],[-2.7971,0.71602,276.725],[-2.64091,0.960509,367.721],[-1.9274,1.4492,458.359]
-                        ,[-2.66411,1.69239,550.727],[-2.48806,1.28293,641.362],[-2.5084,2.18659,825.153],[-1.99774,2.74832,915.58],[-2.22206,3.06362,1008.57]
-                        ,[-1.58092,3.71229,1098.78],[-2.38745,4.0322,1194.31],[-1.90775,3.8719,1282.82],[-2.38851,3.55197,1376],[-2.53002,4.5956,1554.33]
-                        ,[-2.37756,4.99269,1649.27],[-2.47779,5.32301,1739.18],[-2.57656,5.56711,1833.62],[-1.5952,5.40469,1926.22],[-2.4908,5.73247,2016.08]
-                        ,[-2.55969,5.48591,2106.58],[0.0278091,2.98048,1891.1],[-1.2368,2.89992,1978.35],[-2.31405,2.32779,2063.46],[-1.35977,2.00157,2151.9]
+    LOCAL PERS pos CorrBB{50}:=[[3.45388,-0.812033,83.1223],[3.70053,-0.49684,181.997],[3.94545,-0.817841,279.671],[2.7114,-1.05896,374.567],[3.13024,-1.85581,471.07]
+                        ,[4.18132,-1.29791,567.912],[7.4418,-1.05927,658.69],[4.03052,-0.819542,760.094],[6.70412,-0.49811,854.7],[4.74878,-0.820218,951.929]
+                        ,[3.14388,-0.980277,1050.22],[1.99838,-0.817288,1244.49],[4.60081,-0.818932,1336.98],[4.66482,-0.981104,1437.88],[3.54323,-1.21743,1531.89]
+                        ,[4.66132,-1.37793,1627.48],[3.76975,-1.54097,1727.24],[4.02129,-1.53797,1824.92],[11.8609,-1.29787,1917.52],[4.10584,-0.982975,2017.34]
+                        ,[3.05321,-0.575079,2110.46],[-0.837021,-0.0910447,2214.25],[-1.2368,2.89992,1978.35],[-2.31405,2.32779,2063.46],[-1.35977,2.00157,2151.9]
                         ,[0,0,0],[0,0,0],[0,0,0],[0,0,0],[0,0,0]
                         ,[0,0,0],[0,0,0],[0,0,0],[0,0,0],[0,0,0]
                         ,[0,0,0],[0,0,0],[0,0,0],[0,0,0],[0,0,0]
@@ -98,7 +98,7 @@ MODULE A_15936_5_Railing_ST2_SLL
                         
     LOCAL PERS num wobjA:=45; !Angle of table
 
-    LOCAL PERS num partCounter:=4; !counter
+    LOCAL PERS num partCounter:=1; !counter
     
     !**************************************************************************************************************    
     !**********************************************local variables*************************************************    
@@ -117,9 +117,9 @@ MODULE A_15936_5_Railing_ST2_SLL
     !**********************************************local Persistent*************************************************    
     !**************************************************************************************************************
 
-    LOCAL PERS num dx:=100;    !X coordination of inside Down right edge of part
-    LOCAL PERS num dy:=-509;  !Y coordination of Down right edge of part
-    LOCAL PERS num dz:=1629;    !Z coordination of Down right edge of part
+    LOCAL PERS num dx:=60;    !X coordination of inside Down right edge of part
+    LOCAL PERS num dy:=-570;  !Y coordination of Down right edge of part
+    LOCAL PERS num dz:=861;    !Z coordination of Down right edge of part
 
     !**************************************************************************************************************    
     !**************************Special robot targets to use in procedures and functions****************************    
@@ -132,7 +132,7 @@ MODULE A_15936_5_Railing_ST2_SLL
     
     LOCAL PERS robtarget RT:= [[0,0,0],[0.5,-0.5,-0.5,0.5],[0,0,-1,0],[950,9E+09,9E+09,9E+09,0,9E+09]];!wRot1
     
-    LOCAL PERS robtarget RT0 := [[0,0,-1],[0.5,-0.5,-0.5,0.5],[1,-1,0,0],[2116,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for search positions and Weld_2G_H and Weld_2G_V
+    LOCAL PERS robtarget RT0 := [[0,0,-1],[0.5,-0.5,-0.5,0.5],[1,-1,0,0],[1349,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for search positions and Weld_2G_H and Weld_2G_V
     LOCAL PERS robtarget RT1 := [[0,-2,0],[0.93,-0.19,-0.25,0.19],[1,-1,-1,0],[1306.45,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for Weld_3G_E
     LOCAL PERS robtarget RT2 := [[0,0,0],[0.45,-0.76,-0.47,0.09],[0,-2,1,1],[3356.99,9E+09,9E+09,9E+09,40,9E+09]];!wobjUse\ using for Weld_3F_SW and Weld_3F_SW_L
     LOCAL PERS robtarget Rt3 := [[0,0,0],[0.76,-0.45,-0.09,0.47],[1,-1,-1,0],[4621.83,9E+09,9E+09,9E+09,40,9E+09]];!wobjUse\ using for Weld_3F_SE and Weld_3F_SE_L
@@ -147,7 +147,7 @@ MODULE A_15936_5_Railing_ST2_SLL
     !********************************************Work Object data**************************************************    
     !**************************************************************************************************************   
     
-    LOCAL PERS wobjdata wobjSt2:=[FALSE,FALSE,"STN2",[[0,0,0],[1,0,0,0]],[[101,-510,1616],[1,0,0,0]]];
+    LOCAL PERS wobjdata wobjSt2:=[FALSE,FALSE,"STN2",[[0,0,0],[1,0,0,0]],[[63,-571,849],[1,0,0,0]]];
 
     !**************************************************************************************************************    
     !*************************************************Local Variables********************************************** 
@@ -178,7 +178,7 @@ MODULE A_15936_5_Railing_ST2_SLL
             "",
             "";       
         IF s=1 THEN
-            ReadyToWork 2;
+!            ReadyToWork 2;
             RailingJob TRUE;
         ELSE
             RailingJob FALSE;
@@ -448,6 +448,10 @@ MODULE A_15936_5_Railing_ST2_SLL
         
         MoveJ Offs(overST2,0,h/2,0), v1000, z50, tWeldGun\WObj:=wRot2;            
     
+        !WobjN:=WobjCorr (wobjSt2,OdB{1},5,h,w,t1,t1,t2,t3,t4);
+        !Weld_ARC_N_test WobjN,OdB{1},CorrBT{1};
+        !Stop;
+        
         !top side of Balusters welding
         FOR i FROM 1 TO n2 DO
             WobjN:=WobjCorr (wobjSt2,OdB{i},5,h,w,t1,t1,t2,t3,t4);
@@ -511,7 +515,7 @@ MODULE A_15936_5_Railing_ST2_SLL
     
         !Top first Post weld
         WobjN:=WobjCorr (wobjSt2,OdP{1},1,h,w,t1,t1,t2,t3,t4);
-        Weld_2G_v WobjN,OdP{1},CorrPT{1},"OvT",t1;
+        Weld_2G_V WobjN,OdP{1},CorrPT{1},"OvT",t1;
 
         !Top Second Post weld up to (n1-1)th Post
         FOR i FROM 2 TO n1-1 DO
@@ -637,7 +641,7 @@ MODULE A_15936_5_Railing_ST2_SLL
             
             Weld_3F_NW WobjN,OdP,CorrP,w;
             Weld_3G_E WobjN,OdP,CorrP,w;
-            Weld_2G_H WobjN,OdP,CorrP,"LB",t1;
+            Weld_2G_H WobjN,OdP,CorrP,"RB",t1;
             
         ELSEIF cornerPositionNumber=8 THEN
             

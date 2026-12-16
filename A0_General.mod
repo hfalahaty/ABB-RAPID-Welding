@@ -75,16 +75,17 @@ MODULE A0_General
     
     LOCAL PERS robtarget RT:=   [[0,0,0],[0.5,-0.5,-0.5,0.5],[0,0,-1,0],[950,9E+09,9E+09,9E+09,0,9E+09]];!wRot1
     
-    LOCAL PERS robtarget RT0 := [[0,0,0],[0.5,-0.5,-0.5,0.5],[1,-1,0,0],[2967,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for search positions and Weld_2G_H and Weld_2G_V
-    LOCAL PERS robtarget RT1 := [[1,-2,0],[0.93,-0.19,-0.25,0.19],[1,-1,-1,0],[1340,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for Weld_3G_E
-    LOCAL PERS robtarget RT2 := [[0,0,0],[0.45,-0.76,-0.47,0.09],[0,-2,1,1],[2749,9E+09,9E+09,9E+09,-30,9E+09]];!wobjUse\ using for Weld_3F_SW and Weld_3F_SW_L
-    LOCAL PERS robtarget Rt3 := [[0,0,0],[0.76,-0.45,-0.09,0.47],[1,-1,-1,0],[3648,9E+09,9E+09,9E+09,-30,9E+09]];!wobjUse\ using for Weld_3F_SE and Weld_3F_SE_L
-    LOCAL PERS robtarget RT4 := [[0,-2,0],[0.19,-0.93,0.25,0.19],[0,-2,1,1],[3908,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for Weld_3G_W
-    LOCAL PERS robtarget RT5 := [[0,0,0],[0.45,0.76,-0.47,-0.09],[1,-1,1,0],[1999,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_NW and Weld_3F_NW_L
-    LOCAL PERS robtarget RT6 := [[0,0,0],[0.76,0.45,-0.09,-0.47],[0,0,-2,0],[3148,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_NE and Weld_3F_NE_L
+    LOCAL PERS robtarget RT0 := [[0,0,0],[0.5,-0.5,-0.5,0.5],[1,-1,0,0],[2669,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for search positions and Weld_2G_H and Weld_2G_V
+    LOCAL PERS robtarget RT1 := [[0,2,0],[0.93,0.19,-0.25,-0.19],[1,-1,-1,0],[838,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3G_E
+    LOCAL PERS robtarget RT2 := [[0,0,0],[0.45,-0.76,-0.47,0.09],[0,-2,1,1],[2747,9E+09,9E+09,9E+09,-30,9E+09]];!wobjUse\ using for Weld_3F_SW and Weld_3F_SW_L
+    LOCAL PERS robtarget Rt3 := [[0,0,0],[0.76,-0.45,-0.09,0.47],[1,-1,-1,0],[2487,9E+09,9E+09,9E+09,-30,9E+09]];!wobjUse\ using for Weld_3F_SE and Weld_3F_SE_L
+    LOCAL PERS robtarget RT4 := [[0,2,0],[0.19,0.93,0.25,-0.19],[0,-2,1,1],[3974,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3G_W
+    LOCAL PERS robtarget RT5 := [[0,0,0],[0.45,0.76,-0.47,-0.09],[1,-1,1,0],[1997,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_NW and Weld_3F_NW_L
+    LOCAL PERS robtarget RT6 := [[0,0,0],[0.76,0.45,-0.09,-0.47],[0,0,-2,0],[1987,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_NE and Weld_3F_NE_L
 
-    LOCAL PERS robtarget RB1 := [[0,2,-5],[0.54,-0.75,-0.28,0.21],[1,-1,-1,0],[3563,9E+09,9E+09,9E+09,-30,9E+09]];!wobjUse\ using for  Weld_ARC_N
-    LOCAL PERS robtarget RB2 := [[0,0,-7],[0.75,0.54,-0.21,-0.28],[0,-1,-2,0],[3063,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for  Weld_ARC_S
+    LOCAL PERS robtarget RB1 := [[0,2,-5],[0.54,-0.75,-0.28,0.21],[1,-1,-1,0],[3553,9E+09,9E+09,9E+09,-30,9E+09]];!wobjUse\ using for  Weld_ARC_N
+    LOCAL PERS robtarget RB2 := [[0,1,-7],[-0.75,-0.54,0.21,0.28],[0,0,-3,0],[3053,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for  Weld_ARC_S
+    LOCAL PERS robtarget RB3 := [[-9,0,0],[0.515197,-0.736683,-0.351764,0.261024],[1,2,-2,1],[1445,9E+09,9E+09,9E+09,-30,9E+09]];!wobjUse\ using for  Weld_ARC_S
     
     !**************************************************************************************************************    
     !************************************************Robot DATA*****************************************************    
@@ -96,8 +97,8 @@ MODULE A0_General
     TASK PERS welddata weld_2F2G_a4:=   [9,7,[7,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,0,0,0]];
     TASK PERS welddata weld_2F2G_a8:=   [4,4,[1,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,0,0,0]]; 
     TASK PERS welddata weld_3F:=        [8,10,[8,0,0,0,0,0,0,0,0],[10,0,0,0,0,0,0,0,0]];
-    TASK PERS welddata weld_Baluster:=  [12,11,[11,0,0,0,0,11,0,0,0],[11,0,0,0,0,0,0,0,0]];
-    TASK PERS welddata weld_Baluster_f:=[14,10,[11,0,0,0,0,11,0,0,0],[11,0,0,0,0,0,0,0,0]];
+    TASK PERS welddata weld_Baluster:=  [10,6,[11,0,0,0,0,11,0,0,0],[11,0,0,0,0,0,0,0,0]];
+    TASK PERS welddata weld_Baluster_f:=[15,14,[12,0,0,0,0,11,0,0,0],[11,0,0,0,0,0,0,0,0]];
     TASK PERS welddata weld_3G:=        [12,10,[7,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,0]];
     
     TASK PERS weavedata weave2G2F:=     [3,3,3,8,1,0.2,0,0.4,0,0,0,0,0,0,0];
@@ -130,7 +131,10 @@ MODULE A0_General
 
     LOCAL VAR pos myPos;
     TASK PERS welddata weld_3F_a4:=[9,7,[7,0,0,0,0,0,0,0,0],[10,0,0,0,0,0,0,0,0]];
-    TASK PERS weavedata weave3F_a4:=[1,1,4,4,3,0.2,0,0.2,0,0,0,0,0,0,0];
+    TASK PERS weavedata weave3F_a4:=[1,1,4,5,3,0.3,0,0.3,0,0,0,0,0,0,0];
+    TASK PERS welddata weld_Baluster1:=[12,11,[11,0,0,0,0,11,0,0,0],[11,0,0,0,0,0,0,0,0]];
+    TASK PERS welddata weld_Baluster_S:=[10,8,[13,0,0,0,0,11,0,0,0],[11,0,0,0,0,0,0,0,0]];
+    TASK PERS welddata weld_Baluster_S1:=[6,8,[13,0,0,0,0,11,0,0,0],[11,0,0,0,0,0,0,0,0]];
     
     !**************************************************************************************************************    
     
@@ -408,7 +412,7 @@ MODULE A0_General
             StartStn1;
     
             MoveJ Offs(overST1,0,0,0), v1000, z50, tWeldGun\WObj:=wRot1;            
-            PulseDO\High\PLength:=0.5,soFeedFwd_1;
+            PulseDO\High\PLength:=1.5,soFeedFwd_1;
             
             s:=0;
             TPErase;
@@ -425,7 +429,7 @@ MODULE A0_General
             StartStn2;
     
             MoveJ Offs(overST2,0,0,0), v1000, z50, tWeldGun\WObj:=wRot2;            
-            PulseDO\High\PLength:=0.5,soFeedFwd_1;
+            PulseDO\High\PLength:=1.5,soFeedFwd_1;
             
             s:=0;
             TPErase;
@@ -523,6 +527,7 @@ MODULE A0_General
         
         VAR pos myPos; 
 
+        PDispOff;
         !Set workObject to designated point calculated based on parameters entered by user
         WobjN:= WobjCorr (STwobj, dis,sp, h,w,t0,t1,t2,t3,t4);
         
@@ -538,14 +543,14 @@ MODULE A0_General
 
         IF SP=1 THEN !For SP refer to page 24 of sotware analysis handbook
             
-            MoveJ Offs(RT0,200,0,0), v1000, fine, tWeldGun\WObj:=wobjUse;
+            MoveJ Offs(RT0,200,0,0), v600, fine, tWeldGun\WObj:=wobjUse;
 
             !Move to a suitable point to start Y and Z correction
-            Movej Offs(RT0,50,-30,30), v1000, fine, tWeldGun\WObj:=wobjUse;
+            Movej Offs(RT0,50,-30,30), v600, fine, tWeldGun\WObj:=wobjUse;
             Search_1D RTSy ,Offs(RT0,0,-30,30) , Offs(RT0,0,0,30), v200, tWeldGun\WObj:=wobjUse;
-            Search_1D RTSz ,Offs(RT0,0,-30,30) , Offs(RT0,0,-30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
-            Movel Offs(RT0,0,-30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            MoveJ Offs(RT0,200,0,0), v1000, fine, tWeldGun\WObj:=wobjUse;
+            Search_1D RTSz ,Offs(RT0,0,-20,30) , Offs(RT0,0,-20,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
+            Movel Offs(RT0,0,-30,30),v600,z50,tWeldGun\WObj:=wobjUse;
+            MoveJ Offs(RT0,200,0,0), v600, fine, tWeldGun\WObj:=wobjUse;
             
             !Calculate deviations
             myX:=0;
@@ -554,24 +559,24 @@ MODULE A0_General
 
             !Move to a suitable point to start X correction
             PDispSet [[myX,myY,myZ] , [1,0,0,0]];
-            MoveJ Offs(RT0,200,0,0), v1000, fine, tWeldGun\WObj:=wobjUse;
-            Movel Offs(RT0,50,-5,15),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            MoveJ Offs(RT0,200,0,0), v600, fine, tWeldGun\WObj:=wobjUse;
+            Movel Offs(RT0,50,-5,15),v600,z50,tWeldGun\WObj:=wobjUse; 
             Search_1D RTSx ,Offs(RT0,5,-5,15) , Offs(RT0,-15,-5,15), v200, tWeldGun\WObj:=wobjUse;  
-            Movel Offs(RT0,50,-5,15),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,50,-5,15),v600,z50,tWeldGun\WObj:=wobjUse; 
             PDispOff;
             myX:=RTSx.trans.x;
 
             
         ELSEIF SP=2 THEN !For SP refer to page 24 of sotware analysis handbook
         
-            MoveJ Offs(RT0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
+            MoveJ Offs(RT0,200,0,0),v600,z50,tWeldGun\WObj:=wobjUse;
 
             !Move to a suitable point to start Y and Z correction
-            Movej Offs(RT0,100,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movej Offs(RT0,100,-30,-30),v600,z50,tWeldGun\WObj:=wobjUse; 
             Search_1D RTSy ,Offs(RT0,0,-30,-30) , Offs(RT0,0,0,-30), v200, tWeldGun\WObj:=wobjUse;
-            Search_1D RTSz ,Offs(RT0,0,-30,-30) , Offs(RT0,0,-30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
-            Movel Offs(RT0,0,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Movej Offs(RT0,200,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+            Search_1D RTSz ,Offs(RT0,0,-20,-30) , Offs(RT0,0,-20,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
+            Movel Offs(RT0,0,-30,-30),v600,z50,tWeldGun\WObj:=wobjUse;
+            Movej Offs(RT0,200,-30,-30),v600,z50,tWeldGun\WObj:=wobjUse;
             
             !Calculate deviations
             myX:=0;
@@ -580,22 +585,22 @@ MODULE A0_General
 
             !Move to a suitable point to start X correction
             PDispSet [[myX,myY,myZ] , [1,0,0,0]];
-            Movel Offs(RT0,50,-5,-15),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,50,-5,-15),v600,z50,tWeldGun\WObj:=wobjUse; 
             Search_1D RTSx ,Offs(RT0,5,-5,-15) , Offs(RT0,-15,-5,-15), v200, tWeldGun\WObj:=wobjUse;  
-            Movel Offs(RT0,50,-5,-15),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,50,-5,-15),v600,z50,tWeldGun\WObj:=wobjUse; 
             PDispOff;
             myX:=RTSx.trans.x;
             
         ELSEIF SP=3 THEN !For SP refer to page 24 of sotware analysis handbook
             
-            MoveJ Offs(RT0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
+            MoveJ Offs(RT0,200,0,0),v600,z50,tWeldGun\WObj:=wobjUse;
 
             !Move to a suitable point to start Y and Z correction
-            !Movej Offs(RT0,100,30,30),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            !Movej Offs(RT0,100,30,30),v600,z50,tWeldGun\WObj:=wobjUse; 
             Search_1D RTSy ,Offs(RT0,0,30,30) , Offs(RT0,0,0,30), v200, tWeldGun\WObj:=wobjUse;
-            Search_1D RTSz ,Offs(RT0,0,30,30) , Offs(RT0,0,30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
-            Movel Offs(RT0,0,30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Movej Offs(RT0,200,30,30),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Search_1D RTSz ,Offs(RT0,0,20,30) , Offs(RT0,0,20,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
+            Movel Offs(RT0,0,20,30),v600,z50,tWeldGun\WObj:=wobjUse;
+            Movej Offs(RT0,200,30,30),v600,z50,tWeldGun\WObj:=wobjUse; 
             
             !Calculate deviations
             myX:=0;
@@ -604,23 +609,23 @@ MODULE A0_General
 
             !Move to a suitable point to start X correction
             PDispSet [[myX,myY,myZ] , [1,0,0,0]];
-            Movel Offs(RT0,50,5,15),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,50,5,15),v600,z50,tWeldGun\WObj:=wobjUse; 
             Search_1D RTSx, Offs(RT0,5,5,15) , Offs(RT0,-15,5,15), v200, tWeldGun\WObj:=wobjUse;  
-            Movel Offs(RT0,50,5,15),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,50,5,15),v600,z50,tWeldGun\WObj:=wobjUse; 
             PDispOff;
             myX:=RTSx.trans.x;
 
             
         ELSEIF SP=4 THEN !For SP refer to page 24 of sotware analysis handbook
             
-            Movej Offs(RT0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
+            Movej Offs(RT0,100,0,0),v600,z50,tWeldGun\WObj:=wobjUse;
 
             !Move to a suitable point to start Y and Z correction
-            Movej Offs(RT0,100,30,-30),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movej Offs(RT0,100,30,-30),v600,z50,tWeldGun\WObj:=wobjUse; 
             Search_1D RTSy ,Offs(RT0,0,30,-30) , Offs(RT0,0,0,-30), v200, tWeldGun\WObj:=wobjUse;
-            Search_1D RTSz ,Offs(RT0,0,30,-30) , Offs(RT0,0,30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
-            Movel Offs(RT0,0,30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Movej Offs(RT0,200,30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+            Search_1D RTSz ,Offs(RT0,0,20,-30) , Offs(RT0,0,20,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
+            Movel Offs(RT0,0,30,-30),v600,z50,tWeldGun\WObj:=wobjUse;
+            Movej Offs(RT0,200,30,-30),v600,z50,tWeldGun\WObj:=wobjUse;
             
             !Calculate deviations
             myX:=0;
@@ -629,24 +634,24 @@ MODULE A0_General
 
             !Move to a suitable point to start X correction
             PDispSet [[myX,myY,myZ] , [1,0,0,0]];
-            Movel Offs(RT0,50,5,-15),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,50,5,-15),v600,z50,tWeldGun\WObj:=wobjUse; 
             Search_1D RTSx ,Offs(RT0,5,5,-15) , Offs(RT0,-15,5,-15), v200, tWeldGun\WObj:=wobjUse;  
-            Movel Offs(RT0,50,5,-15),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,50,5,-15),v600,z50,tWeldGun\WObj:=wobjUse; 
             PDispOff;
             myX:=RTSx.trans.x;
 
         
         ELSEIF SP=5 THEN !For SP refer to page 24 of sotware analysis handbook
 
-            MoveJ Offs(RT0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
+            MoveJ Offs(RT0,100,0,0),v600,z50,tWeldGun\WObj:=wobjUse;
 
             !Move to a suitable point to start Y and Z correction
-            Movel Offs(RT0,(w-t4)/2+50,-20,15),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Movel Offs(RT0,(w-t4)/2,-20,15),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,(w-t4)/2+50,-20,15),v600,z50,tWeldGun\WObj:=wobjUse;
+            Movel Offs(RT0,(w-t4)/2,-20,15),v600,z50,tWeldGun\WObj:=wobjUse; 
             Search_1D RTSy ,Offs(RT0,(w-t4)/2,-20,15) , Offs(RT0,(w-t4)/2,0,15), v200, tWeldGun\WObj:=wobjUse;
-            Movel Offs(RT0,(w-t4)/2-5,-20,15),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,(w-t4)/2-5,-20,15),v600,z50,tWeldGun\WObj:=wobjUse; 
             Search_1D RTSz ,Offs(RT0,0,-20,15) , Offs(RT0,0,-20,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
-            Movel Offs(RT0,100,-20,10),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,100,-20,10),v600,z50,tWeldGun\WObj:=wobjUse; 
             
             !Calculate deviations
             myX:=0;
@@ -655,22 +660,22 @@ MODULE A0_General
 
             !Move to a suitable point to start X correction
             PDispSet [[myX,myY,myZ] , [1,0,0,0]];
-            Movel Offs(RT0,50,-20,2),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,50,-20,2),v600,z50,tWeldGun\WObj:=wobjUse; 
             Search_1D RTSx ,Offs(RT0,(w-t4)/2-15,-20,2) , Offs(RT0,-15,-20,2), v200, tWeldGun\WObj:=wobjUse;  
-            Movel Offs(RT0,50,-20,2),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,50,-20,2),v600,z50,tWeldGun\WObj:=wobjUse; 
             PDispOff;
             myX:=RTSx.trans.x;
             
         ELSEIF SP=6 THEN !For SP refer to page 24 of sotware analysis handbook
             
-            MoveJ Offs(RT0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
+            MoveJ Offs(RT0,100,0,0),v600,z50,tWeldGun\WObj:=wobjUse;
             
             !Move to a suitable point to start Y and Z correction
-            Movel Offs(RT0,(w-t4)/2+50,20,15),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,(w-t4)/2+50,20,15),v600,z50,tWeldGun\WObj:=wobjUse; 
             Search_1D RTSy ,Offs(RT0,(w-t4)/2-5,20,15) , Offs(RT0,(w-t4)/2-5,0,15), v200, tWeldGun\WObj:=wobjUse;
-            Movel Offs(RT0,(w-t4)/2-5,20,15),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,(w-t4)/2-5,20,15),v600,z50,tWeldGun\WObj:=wobjUse; 
             Search_1D RTSz ,Offs(RT0,0,20,15) , Offs(RT0,0,20,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
-            Movel Offs(RT0,30,20,15),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,30,20,15),v600,z50,tWeldGun\WObj:=wobjUse; 
             
             !Calculate deviations
             myX:=0;
@@ -679,9 +684,9 @@ MODULE A0_General
             
             !Move to a suitable point to start X correction
             PDispSet [[myX,myY,myZ] , [1,0,0,0]];
-            Movel Offs(RT0,50,20,10),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,50,20,10),v600,z50,tWeldGun\WObj:=wobjUse; 
             Search_1D RTSx, Offs(RT0,(w-t4)/2-15,20,3), Offs(RT0,-15,20,3), v200, tWeldGun\WObj:=wobjUse;  
-            Movel Offs(RT0,50,20,9),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Movel Offs(RT0,50,20,9),v600,z50,tWeldGun\WObj:=wobjUse; 
             PDispOff;
             myX:=RTSx.trans.x;
 
@@ -839,8 +844,25 @@ MODULE A0_General
             RT1.robconf:=[1,-1,-1,0];
             RT1.extax:=[wobjUse.oframe.trans.z,9E+09,9E+09,9E+09,PosAn,9E+09];
             
-            RT0.trans:=[0,60,0];
+            RT0.trans:=[0,0,0];
             RT0.extax:=[wobjUse.oframe.trans.z,9E+09,9E+09,9E+09,0,9E+09];
+            
+            !Set new robotTarget over new workObject and move torch 400 mm above it
+            MoveJ Offs(RT0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
+            PulseDO\High\PLength:=1.5,soFeedFwd_1;
+    
+            Movej Offs(RT0,100,20,-30),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Search_1D RTSz ,Offs(RT0,0,20,-30) , Offs(RT0,0,20,0), v200, tWeldGun\WObj:=wobjUse;
+    
+            Movel Offs(RT0,0,20,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+            
+            !Calculate deviations
+            PDispSet RTSz;
+            
+            Movel Offs(RT0,50,20,-5),v1000,z50,tWeldGun\WObj:=wobjUse;
+            Search_1D RTSx, Offs(RT0,5,20,-5) , Offs(RT0,-15,20,-5), v200, tWeldGun\WObj:=wobjUse;  
+            Movej Offs(RT0,200,20,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+
         ELSE
             RT1.trans:=[1,-2,0];
             RT1.rot:=[0.93,-0.19,-0.25,0.19];
@@ -849,37 +871,26 @@ MODULE A0_General
             
             RT0.trans:=[0,0,0];
             RT0.extax:=[wobjUse.oframe.trans.z+500,9E+09,9E+09,9E+09,0,9E+09];
+            
+            !Set new robotTarget over new workObject and move torch 400 mm above it
+            MoveJ Offs(RT0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
+            PulseDO\High\PLength:=1.5,soFeedFwd_1;
+    
+            Movej Offs(RT0,100,-20,-30),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Search_1D RTSz ,Offs(RT0,0,-20,-30) , Offs(RT0,0,-20,0), v200, tWeldGun\WObj:=wobjUse;
+    
+            Movel Offs(RT0,0,-20,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+            
+            !Calculate deviations
+            PDispSet RTSz;
+            
+            Movel Offs(RT0,50,-20,-5),v1000,z50,tWeldGun\WObj:=wobjUse;
+            Search_1D RTSx, Offs(RT0,5,-20,-5) , Offs(RT0,-15,-20,-5), v200, tWeldGun\WObj:=wobjUse;  
+            Movej Offs(RT0,200,-20,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+
         ENDIF
         
-        !Set new robotTarget over new workObject and move torch 400 mm above it
-        MoveJ Offs(RT0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
-        PulseDO\High\PLength:=1.5,soFeedFwd_1;
 
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
-            Movej Offs(RT0,100,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse; 
-            Search_1D RTSz ,Offs(RT0,0,-30,-30) , Offs(RT0,0,-30,0), v200, tWeldGun\WObj:=wobjUse;
-            IF Abs(RTSz.trans.z)>12 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";  
-            ENDIF
-        ENDWHILE
-
-        Movel Offs(RT0,0,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-        
-        !Calculate deviations
-        PDispSet RTSz;
-        
-        Movel Offs(RT0,50,-15,-5),v1000,z50,tWeldGun\WObj:=wobjUse;
-        Search_1D RTSx, Offs(RT0,5,-30,-5) , Offs(RT0,-15,-30,-5), v200, tWeldGun\WObj:=wobjUse;  
-        Movej Offs(RT0,200,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-        
         PDispSet [[RTSx.trans.x,RTSz.trans.y,RTSz.trans.z] , [1,0,0,0]];
         
         Movej Offs(RT1,200,0,0),v1000,z50,tWeldGun\WObj:=WobjUse;
@@ -925,39 +936,14 @@ MODULE A0_General
         MoveJ Offs(RT0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
         PulseDO\High\PLength:=1.5,soFeedFwd_1;
 
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
-            Movej Offs(RT0,100,-30,30),v1000,z50,tWeldGun\WObj:=wobjUse; 
-            Search_1D RTSy ,Offs(RT0,0,-30,30) , Offs(RT0,0,0,30), v200, tWeldGun\WObj:=wobjUse;
-            IF Abs(RTSy.trans.y)>3 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";                   
-            ENDIF
-        ENDWHILE
+        Movej Offs(RT0,100,-30,30),v1000,z50,tWeldGun\WObj:=wobjUse; 
+        Search_1D RTSy ,Offs(RT0,0,-30,30) , Offs(RT0,0,0,30), v200, tWeldGun\WObj:=wobjUse;
+    
+        Movel Offs(RT0,0,-20,30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Search_1D RTSz ,Offs(RT0,0,-20,30) , Offs(RT0,0,-20,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
         
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
-            Search_1D RTSz ,Offs(RT0,0,-30,30) , Offs(RT0,0,-30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
-            IF Abs(RTSz.trans.z)>3 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";  
-            ENDIF
-        ENDWHILE
-        
-        Movel Offs(RT0,0,-30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
-        Movej Offs(RT0,200,-30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Movel Offs(RT0,0,-20,30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Movej Offs(RT0,200,-20,30),v1000,z50,tWeldGun\WObj:=wobjUse;
         PulseDO\High\PLength:=1.5, doFeedBwd_1;
         
         Movel Offs(RT0,50,-5,15),v1000,z50,tWeldGun\WObj:=wobjUse;
@@ -968,8 +954,8 @@ MODULE A0_General
         PDispSet RTSx;
 
         !Welding side (PG3F)
-        ArcLStart Offs(RT2,1,0,0), v150, smUse,weld_3F_a4, fine, tWeldGun\WObj:=wobjUse;
-        ArcLEnd Offs(RT2,-w,0,0), v150, smUse, weld_3F_a4, fine, tWeldGun\WObj:=wobjUse;
+        ArcLStart Offs(RT2,1,0,0), v150, smUse,weld_3F_a4\Weave:=weave3F_a4, fine, tWeldGun\WObj:=wobjUse;
+        ArcLEnd Offs(RT2,-w,0,0), v150, smUse, weld_3F_a4\Weave:=weave3F_a4, fine, tWeldGun\WObj:=wobjUse;
 
         !Over weld position
         Movel Offs(RT2,200,-9,9),v500,z50,tWeldGun\WObj:=WobjUse;
@@ -1003,36 +989,10 @@ MODULE A0_General
         
         PulseDO\High\PLength:=1.5,soFeedFwd_1;
 
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
             Movej Offs(RT0,100,-30,30),v1000,z50,tWeldGun\WObj:=wobjUse; 
             Search_1D RTSy ,Offs(RT0,0,-30,30) , Offs(RT0,0,0,30), v200, tWeldGun\WObj:=wobjUse;
-            IF Abs(RTSy.trans.y)>3 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";                   
-            ENDIF
-        ENDWHILE
         
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
             Search_1D RTSz ,Offs(RT0,0,-30,30) , Offs(RT0,0,-30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
-            IF Abs(RTSz.trans.z)>3 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";  
-            ENDIF
-        ENDWHILE
         
         Movel Offs(RT0,0,-30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
         Movej Offs(RT0,200,-30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
@@ -1084,41 +1044,15 @@ MODULE A0_General
         MoveJ Offs(RT0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
         PulseDO\High\PLength:=1.5,soFeedFwd_1;
 
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
-            Movej Offs(RT0,100,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Search_1D RTSy ,Offs(RT0,0,-30,-30) , Offs(RT0,0,0,-30), v200, tWeldGun\WObj:=wobjUse;
-            IF Abs(RTSy.trans.y)>3 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";                   
-            ENDIF
-        ENDWHILE
+        Movej Offs(RT0,100,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Search_1D RTSy ,Offs(RT0,0,-30,-30) , Offs(RT0,0,0,-30), v200, tWeldGun\WObj:=wobjUse;
+    
+        Movel Offs(RT0,0,-20,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Movej Offs(RT0,50,-20,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Search_1D RTSz ,Offs(RT0,0,-20,-30) , Offs(RT0,0,-20,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
         
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
-            Movel Offs(RT0,0,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Movej Offs(RT0,50,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Search_1D RTSz ,Offs(RT0,0,-30,-30) , Offs(RT0,0,-30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
-            IF Abs(RTSz.trans.z)>3 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";  
-            ENDIF
-        ENDWHILE
-        
-        Movel Offs(RT0,0,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-        Movej Offs(RT0,200,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Movel Offs(RT0,0,-20,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Movej Offs(RT0,200,-20,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
         
         !Calculate deviations
       
@@ -1132,8 +1066,8 @@ MODULE A0_General
         PDispSet RTSx;
             
         !Welding side (PG3F)
-        ArcLStart Offs(RT3,1,0,0), v150, smUse, weld_3F_a4, fine, tWeldGun\WObj:=wobjUse;
-        ArcLEnd Offs(RT3,-w+1,0,0), v150, smUse, weld_3F_a4, fine, tWeldGun\WObj:=wobjUse;
+        ArcLStart Offs(RT3,1,0,0), v150, smUse, weld_3F_a4\Weave:=weave3F_a4, fine, tWeldGun\WObj:=wobjUse;
+        ArcLEnd Offs(RT3,-w+1,0,0), v150, smUse, weld_3F_a4\Weave:=weave3F_a4, fine, tWeldGun\WObj:=wobjUse;
         
         !Over weld position
         Movel Offs(RT3,200,-8,-8),v500,z50,tWeldGun\WObj:=WobjUse;
@@ -1168,38 +1102,12 @@ MODULE A0_General
     
         PulseDO\High\PLength:=1.5,soFeedFwd_1;
 
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
-            Movej Offs(RT0,100,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Search_1D RTSy ,Offs(RT0,0,-30,-30) , Offs(RT0,0,0,-30), v200, tWeldGun\WObj:=wobjUse;
-            IF Abs(RTSy.trans.y)>3 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";                   
-            ENDIF
-        ENDWHILE
-        
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
-            Movel Offs(RT0,0,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Movej Offs(RT0,50,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Search_1D RTSz ,Offs(RT0,0,-30,-30) , Offs(RT0,0,-30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
-            IF Abs(RTSz.trans.z)>3 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";  
-            ENDIF
-        ENDWHILE
+        Movej Offs(RT0,100,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Search_1D RTSy ,Offs(RT0,0,-30,-30) , Offs(RT0,0,0,-30), v200, tWeldGun\WObj:=wobjUse;
+    
+        Movel Offs(RT0,0,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Movej Offs(RT0,50,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Search_1D RTSz ,Offs(RT0,0,-30,-30) , Offs(RT0,0,-30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
         
         Movel Offs(RT0,0,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
         Movej Offs(RT0,200,-30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
@@ -1246,42 +1154,49 @@ MODULE A0_General
             RT4.trans:=[0,2,0];
             RT4.rot:=[0.19,0.93,0.25,-0.19];
             RT4.extax:=[wobjUse.oframe.trans.z,9E+09,9E+09,9E+09,PosAn,9E+09];
+
+            !Set new robotTarget over new workObject and move torch 400 mm above it
+            MoveJ Offs(RT0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
+            PulseDO\High\PLength:=1.5,soFeedFwd_1;
+            
+            Movej Offs(RT0,100,20,30),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Search_1D RTSz ,Offs(RT0,0,20,30) , Offs(RT0,0,20,0), v200, tWeldGun\WObj:=wobjUse;
+    
+            Movel Offs(RT0,0,20,30),v1000,z50,tWeldGun\WObj:=wobjUse;
+            Movej Offs(RT0,200,20,30),v1000,z50,tWeldGun\WObj:=wobjUse;
+            
+            !Calculate deviations
+            PDispSet RTSz;
+            
+            Movel Offs(RT0,50,20,5),v1000,z50,tWeldGun\WObj:=wobjUse;
+            Search_1D RTSx, Offs(RT0,5,20,5) , Offs(RT0,-15,20,5), v200, tWeldGun\WObj:=wobjUse;  
+            Movej Offs(RT0,200,20,30),v1000,z50,tWeldGun\WObj:=wobjUse;
+
         ELSE
             RT0.extax:=[wobjUse.oframe.trans.z+750,9E+09,9E+09,9E+09,0,9E+09];
             RT4.trans:=[0,-2,0];
             RT4.rot:=[0.19,-0.93,0.25,0.19];
             RT4.extax:=[wobjUse.oframe.trans.z+750,9E+09,9E+09,9E+09,0,9E+09];
+
+            !Set new robotTarget over new workObject and move torch 400 mm above it
+            MoveJ Offs(RT0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
+            PulseDO\High\PLength:=1.5,soFeedFwd_1;
+            
+            Movej Offs(RT0,100,-20,30),v1000,z50,tWeldGun\WObj:=wobjUse; 
+            Search_1D RTSz ,Offs(RT0,0,-20,30) , Offs(RT0,0,-20,0), v200, tWeldGun\WObj:=wobjUse;
+    
+            Movel Offs(RT0,0,-20,30),v1000,z50,tWeldGun\WObj:=wobjUse;
+            Movej Offs(RT0,200,-20,30),v1000,z50,tWeldGun\WObj:=wobjUse;
+            
+            !Calculate deviations
+            PDispSet RTSz;
+            
+            Movel Offs(RT0,50,-20,5),v1000,z50,tWeldGun\WObj:=wobjUse;
+            Search_1D RTSx, Offs(RT0,5,-20,5) , Offs(RT0,-15,-20,5), v200, tWeldGun\WObj:=wobjUse;  
+            Movej Offs(RT0,200,-20,30),v1000,z50,tWeldGun\WObj:=wobjUse;
+
         ENDIF
 
-        !Set new robotTarget over new workObject and move torch 400 mm above it
-        MoveJ Offs(RT0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
-        PulseDO\High\PLength:=1.5,soFeedFwd_1;
-        
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
-            Movej Offs(RT0,100,-30,30),v1000,z50,tWeldGun\WObj:=wobjUse; 
-            Search_1D RTSz ,Offs(RT0,0,-30,30) , Offs(RT0,0,-30,0), v200, tWeldGun\WObj:=wobjUse;
-            IF Abs(RTSz.trans.z)>12 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";  
-            ENDIF
-        ENDWHILE        
-
-        Movel Offs(RT0,0,-30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
-        Movej Offs(RT0,200,-30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
-        
-        !Calculate deviations
-        PDispSet RTSz;
-        
-        Movel Offs(RT0,50,-15,5),v1000,z50,tWeldGun\WObj:=wobjUse;
-        Search_1D RTSx, Offs(RT0,5,-30,5) , Offs(RT0,-15,-30,5), v200, tWeldGun\WObj:=wobjUse;  
-        Movej Offs(RT0,200,-30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
         
         PDispSet [[RTSx.trans.x,RTSz.trans.y,RTSz.trans.z] , [1,0,0,0]];
         
@@ -1329,37 +1244,11 @@ MODULE A0_General
         MoveJ Offs(RT0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
         PulseDO\High\PLength:=1.5,soFeedFwd_1;
 
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
-            Movej Offs(RT0,100,30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Search_1D RTSy ,Offs(RT0,0,30,30) , Offs(RT0,0,0,30), v200, tWeldGun\WObj:=wobjUse;
-            IF Abs(RTSy.trans.y)>3 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";                   
-            ENDIF
-        ENDWHILE
-        
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
-            Movej Offs(RT0,50,30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Search_1D RTSz ,Offs(RT0,0,30,30) , Offs(RT0,0,30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
-            IF Abs(RTSz.trans.z)>3 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";  
-            ENDIF
-        ENDWHILE
+        Movej Offs(RT0,100,30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Search_1D RTSy ,Offs(RT0,0,30,30) , Offs(RT0,0,0,30), v200, tWeldGun\WObj:=wobjUse;
+
+        Movej Offs(RT0,50,30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Search_1D RTSz ,Offs(RT0,0,20,30) , Offs(RT0,0,20,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
 
         PulseDO\High\PLength:=1.5,doFeedBwd_1;
         
@@ -1371,8 +1260,8 @@ MODULE A0_General
         PDispSet RTSx;
         
         !Welding side (PG3F)
-        ArcLStart Offs(RT5,1,0,0), v150, smUse, weld_3F_a4, fine, tWeldGun\WObj:=wobjUse;
-        ArcLEnd Offs(RT5,-w-2,0,0), v150, smUse, weld_3F_a4, fine, tWeldGun\WObj:=wobjUse;
+        ArcLStart Offs(RT5,1,0,0), v150, smUse, weld_3F_a4\Weave:=weave3F_a4, fine, tWeldGun\WObj:=wobjUse;
+        ArcLEnd Offs(RT5,-w-2,0,0), v150, smUse, weld_3F_a4\Weave:=weave3F_a4, fine, tWeldGun\WObj:=wobjUse;
         
         !Over weld position
         Movel Offs(RT5,200,0,0),v500,z50,tWeldGun\WObj:=WobjUse;
@@ -1407,37 +1296,11 @@ MODULE A0_General
         !MoveJ Offs(RT5,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
         PulseDO\High\PLength:=1.5,soFeedFwd_1;
 
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
-            Movej Offs(RT0,100,30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Search_1D RTSy ,Offs(RT0,0,30,30) , Offs(RT0,0,0,30), v200, tWeldGun\WObj:=wobjUse;
-            IF Abs(RTSy.trans.y)>3 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";                   
-            ENDIF
-        ENDWHILE
-        
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
-            Movej Offs(RT0,50,30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Search_1D RTSz ,Offs(RT0,0,30,30) , Offs(RT0,0,30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
-            IF Abs(RTSz.trans.z)>3 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";  
-            ENDIF
-        ENDWHILE
+        Movej Offs(RT0,100,30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Search_1D RTSy ,Offs(RT0,0,30,30) , Offs(RT0,0,0,30), v200, tWeldGun\WObj:=wobjUse;
+    
+        Movej Offs(RT0,50,30,30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Search_1D RTSz ,Offs(RT0,0,30,30) , Offs(RT0,0,30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
 
         PulseDO\High\PLength:=1.5,doFeedBwd_1;
         
@@ -1489,37 +1352,11 @@ MODULE A0_General
         MoveJ Offs(RT0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
         PulseDO\High\PLength:=1.5,soFeedFwd_1;
         
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
-            Movej Offs(RT0,100,30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Search_1D RTSy ,Offs(RT0,0,30,-30) , Offs(RT0,0,0,-30), v200, tWeldGun\WObj:=wobjUse;
-            IF Abs(RTSy.trans.y)>3 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";                   
-            ENDIF
-        ENDWHILE
-        
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
-            Movej Offs(RT0,50,30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Search_1D RTSz, Offs(RT0,0,30,-30), Offs(RT0,0,30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
-            IF Abs(RTSz.trans.z)>3 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";  
-            ENDIF
-        ENDWHILE
+        Movej Offs(RT0,100,30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Search_1D RTSy ,Offs(RT0,0,30,-30) , Offs(RT0,0,0,-30), v200, tWeldGun\WObj:=wobjUse;
+
+        Movej Offs(RT0,50,30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Search_1D RTSz, Offs(RT0,0,20,-30), Offs(RT0,0,20,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
 
         Movel Offs(RT0,0,30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
         Movej Offs(RT0,200,30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
@@ -1534,8 +1371,8 @@ MODULE A0_General
         PDispSet RTSx;
         
         !Welding side (PG3F)
-        ArcLStart Offs(RT6,0,0,0), v150, smUse, weld_3F_a4, fine, tWeldGun\WObj:=wobjUse;
-        ArcLEnd Offs(RT6,-w,0,0), v150, smUse, weld_3F_a4, fine, tWeldGun\WObj:=wobjUse;
+        ArcLStart Offs(RT6,0,0,0), v150, smUse, weld_3F_a4\Weave:=weave3F_a4, fine, tWeldGun\WObj:=wobjUse;
+        ArcLEnd Offs(RT6,-w,0,0), v150, smUse, weld_3F_a4\Weave:=weave3F_a4, fine, tWeldGun\WObj:=wobjUse;
         
         !Over weld position
         Movel Offs(RT6,200,13,-16),v500,z50,tWeldGun\WObj:=WobjUse;
@@ -1569,37 +1406,10 @@ MODULE A0_General
         
         PulseDO\High\PLength:=1.5,soFeedFwd_1;
         
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
-            Movej Offs(RT0,100,30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Search_1D RTSy ,Offs(RT0,0,30,-30) , Offs(RT0,0,0,-30), v200, tWeldGun\WObj:=wobjUse;
-            IF Abs(RTSy.trans.y)>3 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";                   
-            ENDIF
-        ENDWHILE
+        Movej Offs(RT0,100,30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
+        Search_1D RTSy ,Offs(RT0,0,30,-30) , Offs(RT0,0,0,-30), v200, tWeldGun\WObj:=wobjUse;
 
-        s:=1;
-        WHILE s=1 DO
-            s:=5;
-            Movej Offs(RT0,50,30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
-            Search_1D RTSz ,Offs(RT0,0,30,-30) , Offs(RT0,0,30,0), v200, tWeldGun\WObj:=wobjUse\PrePDisp:=RTSy;
-            IF Abs(RTSz.trans.z)>3 THEN
-                TPErase;
-                TPReadFK s, "Check TCP",
-                    "Search Again",
-                    "",
-                    "",
-                    "",
-                    "Is correct";  
-            ENDIF
-        ENDWHILE
+        Movej Offs(RT0,50,30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
 
         Movel Offs(RT0,0,30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
         Movej Offs(RT0,200,30,-30),v1000,z50,tWeldGun\WObj:=wobjUse;
@@ -1626,6 +1436,74 @@ MODULE A0_General
         
         !!!!!!!!!!!!!!!!!!!!!!!
 
+    ENDPROC
+
+    !( refer to page 25 of sotware analysis handbook )
+    PROC Weld_ARC_N_test(wobjdata CorrectWobj , num position ,pos correction)
+
+        VAR robtarget p0;
+        VAR robtarget p1;
+        VAR robtarget p2;
+        VAR robtarget p3;
+        VAR robtarget p4;
+        
+        PDispOff;
+        PosAn:=-30;
+        
+        WobjUse:=CorrectWobj;
+        PDispSet [correction -[0,0,position], [1,0,0,0]];        
+
+        RB1:= [[-7,0,-12],[0.793697,-0.461716,-0.161402,0.361679],[1,1,-2,1],[1445,9E+09,9E+09,9E+09,-29.9993,9E+09]] ;
+        RB2:= [[0,0,0],[0.67249,-0.665457,-0.215285,0.242028],[1,2,-2,1],[1445.01,9E+09,9E+09,9E+09,-29.9983,9E+09]] ;
+        RB3:= [[-9,0,0],[0.515197,-0.736683,-0.351764,0.261024],[1,2,-2,1],[1445,9E+09,9E+09,9E+09,-29.9984,9E+09]] ;
+
+!        RB1.trans:=[0,2,-5];
+
+        RB1.extax:=[wobjUse.oframe.trans.z+500,9E+09,9E+09,9E+09,PosAn,9E+09];
+        RB2.extax:=[wobjUse.oframe.trans.z+500,9E+09,9E+09,9E+09,PosAn,9E+09];
+        RB3.extax:=[wobjUse.oframe.trans.z+500,9E+09,9E+09,9E+09,PosAn,9E+09];
+
+        p0:=Offs(RB1,0,0,0);
+        p1:=Offs(RB2,0,0,0);
+        p2:=Offs(RB3,0,0,0);
+        
+!        p2:=offs(p0,-(1.9),0,-(3));
+!        p3:=offs(p0,-(7.5),0,-(7.5));
+
+        !Over weld position
+        MoveJ Offs(p0,100,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
+        
+        !Welding
+        ArcLStart p0, v300, smUse, weld_Baluster_S1, fine, tWeldGun\WObj:=wobjUse;
+        ArcL p1, v300, smUse, weld_Baluster_S, fine, tWeldGun\WObj:=wobjUse;
+        ArcLEnd p2, v300, smUse, weld_Baluster_S, fine, tWeldGun\WObj:=wobjUse;
+        !ArcCEnd p1, p2, v300, smUse, weld_Baluster_S, fine, tWeldGun\WObj:=wobjUse;
+!        ArcLStart offs(p3,3,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
+!        ArcLEnd offs(p3,0,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
+
+!        !Over weld position
+!        MoveL Offs(p0,50,0,0),v100,z50,tWeldGun\WObj:=wobjUse;
+
+!        RB1.rot:=[0.54,-0.75,-0.28,0.21];
+!        p0:=Offs(RB1,0,0,0);
+!        p1:=Offs(p0,-(1.9),0,(3));
+!        p4:=Offs(p0,-(7.5),0,(7.5));
+
+!        !Over weld position
+!        MoveJ Offs(p0,50,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
+        
+!        !Welding
+!        ArcLStart p0, v300, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
+!        ArcCEnd p1, p4, v300, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
+!        ArcLStart offs(p4,3,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
+!        ArcLEnd offs(p4,0,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
+
+        !Over weld position
+        MoveL Offs(p0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
+        
+        PDispOff;
+
+        
     ENDPROC
 
     !( refer to page 25 of sotware analysis handbook )
@@ -1660,7 +1538,7 @@ MODULE A0_General
         
         p0:=Offs(RB1,0,0,0);
         p2:=offs(p0,-(1.9),0,-(3));
-        p3:=offs(p0,-(7.5),0,-(7.5));
+        p3:=offs(p0,-(6),0,-(7.5));
 
         !Over weld position
         MoveJ Offs(p0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
@@ -1668,8 +1546,8 @@ MODULE A0_General
         !Welding
         ArcLStart p0, v300, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
         ArcCEnd p2, p3, v300, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
-        ArcLStart offs(p3,3,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
-        ArcLEnd offs(p3,0,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
+        !ArcLStart offs(p3,3,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
+        !ArcLEnd offs(p3,0,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
 
         !Over weld position
         MoveL Offs(p0,50,0,0),v100,z50,tWeldGun\WObj:=wobjUse;
@@ -1677,7 +1555,7 @@ MODULE A0_General
         RB1.rot:=[0.54,-0.75,-0.28,0.21];
         p0:=Offs(RB1,0,0,0);
         p1:=Offs(p0,-(1.9),0,(3));
-        p4:=Offs(p0,-(7.5),0,(7.5));
+        p4:=Offs(p0,-(6),0,(7.5));
 
         !Over weld position
         MoveJ Offs(p0,50,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
@@ -1685,8 +1563,8 @@ MODULE A0_General
         !Welding
         ArcLStart p0, v300, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
         ArcCEnd p1, p4, v300, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
-        ArcLStart offs(p4,3,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
-        ArcLEnd offs(p4,0,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
+        !ArcLStart offs(p4,3,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
+        !ArcLEnd offs(p4,0,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
 
         !Over weld position
         MoveL Offs(p0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
@@ -1713,7 +1591,7 @@ MODULE A0_General
         
         !RB2:= [[150.21,-84.72,-8.20],[0.790415,0.341463,-0.47661,0.177455],[0,0,-3,0],[816.442,9E+09,9E+09,9E+09,29.9979,9E+09]] ;
 
-        RB2.trans:=[0,0,-7];
+        RB2.trans:=[0,1,-7];
 
         IF wobjUse.oframe.trans.y<0 THEN
             RB2.extax:=[wobjUse.oframe.trans.z,9E+09,9E+09,9E+09,PosAn,9E+09];
@@ -1723,41 +1601,35 @@ MODULE A0_General
         
         RB2.rot:=[0.54,0.75,-0.28,-0.21];
         RB2.robconf:=[0,0,-3,0];
-        !RB2.robconf:=[0,0,-3,0];  
         
-        !Over weld position
         p0:=Offs(RB2,0,0,0); !correct position of wire end, aimed to (baluster's center-1)
         p1:=Offs(p0,-(1.9),0,(3));
-        p4:=Offs(p0,-(7.5),0,(7.5));
+        p4:=Offs(p0,-(6),0,(7.5));
         
+        !Over weld position
         MoveJ Offs(p0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
 
         !Welding
         ArcLStart p0, v300, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
         ArcCEnd p1, p4, v300, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
-        ArcLStart offs(p4,3,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
-        ArcLEnd offs(p4,0,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
+        !ArcLStart offs(p4,3,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
+        !ArcLEnd offs(p4,0,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
        
         MoveL Offs(p0,50,0,0), v100, z50, tWeldGun\WObj:=wobjUse;
         
-        RB2.rot:=[0.75,0.54,-0.21,-0.28];
-        RB2.robconf:=[0,-1,-2,0];
-        !RB2.rot:=[0.75,0.54,-0.21,-0.28];
-        !RB2.robconf:=[0,-1,-2,0];
-        
-        
-        !Over weld position
-        !p0:=Offs(RB2,18,-2,-(t3/2-1)+8);
+        RB2.rot:=[-0.75,-0.54,0.21,0.28];
         p0:=Offs(RB2,0,0,0);
         p2:=offs(p0,-(1.9),0,-(3));
-        p3:=offs(p0,-(7.5),0,-(7.5));
+        p3:=offs(p0,-(6),0,-(7.5));
+
+        !Over weld position
         Movej Offs(p0,50,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
         
         !Welding
         ArcLStart p0, v300, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
         ArcCEnd p2, p3, v300, smUse, weld_Baluster, fine, tWeldGun\WObj:=wobjUse;
-        ArcLStart offs(p3,3,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
-        ArcLEnd offs(p3,0,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
+        !ArcLStart offs(p3,3,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
+        !ArcLEnd offs(p3,0,0,0), v150, smUse, weld_Baluster_f, fine, tWeldGun\WObj:=wobjUse;
         
         MoveL Offs(p0,200,0,0),v1000,z50,tWeldGun\WObj:=wobjUse;
 

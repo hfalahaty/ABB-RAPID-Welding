@@ -177,7 +177,7 @@ MODULE A_15936_5_Railing_ST2_SL
             "",
             "";       
         IF s=1 THEN
-            ReadyToWork 2;
+            !ReadyToWork 2;
             RailingJob TRUE;
         ELSE
             RailingJob FALSE;
@@ -609,7 +609,7 @@ MODULE A_15936_5_Railing_ST2_SL
             
             Weld_3F_NW WobjN,OdP,CorrP,w;
             Weld_3G_E WobjN,OdP,CorrP,w;
-            Weld_2G_H WobjN,OdP,CorrP,"LB",t1;
+            Weld_2G_H WobjN,OdP,CorrP,"RB",t1;
             
         ELSEIF cornerPositionNumber=8 THEN
             
