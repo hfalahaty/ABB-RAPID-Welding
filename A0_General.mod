@@ -75,11 +75,11 @@ MODULE A0_General
     
     LOCAL PERS robtarget RT:=   [[0,0,0],[0.5,-0.5,-0.5,0.5],[0,0,-1,0],[950,9E+09,9E+09,9E+09,0,9E+09]];!wRot1
     
-    LOCAL PERS robtarget RT0 := [[0,0,0],[0.5,-0.5,-0.5,0.5],[1,-1,0,0],[2669,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for search positions and Weld_2G_H and Weld_2G_V
-    LOCAL PERS robtarget RT1 := [[0,2,0],[0.93,0.19,-0.25,-0.19],[1,-1,-1,0],[838,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3G_E
+    LOCAL PERS robtarget RT0 := [[0,0,0],[0.5,-0.5,-0.5,0.5],[1,-1,0,0],[1987,9E+09,9E+09,9E+09,0,9E+09]];!wobjUse\ using for search positions and Weld_2G_H and Weld_2G_V
+    LOCAL PERS robtarget RT1 := [[0,2,0],[0.93,0.19,-0.25,-0.19],[1,-1,-1,0],[847,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3G_E
     LOCAL PERS robtarget RT2 := [[0,0,0],[0.45,-0.76,-0.47,0.09],[0,-2,1,1],[2747,9E+09,9E+09,9E+09,-30,9E+09]];!wobjUse\ using for Weld_3F_SW and Weld_3F_SW_L
     LOCAL PERS robtarget Rt3 := [[0,0,0],[0.76,-0.45,-0.09,0.47],[1,-1,-1,0],[2487,9E+09,9E+09,9E+09,-30,9E+09]];!wobjUse\ using for Weld_3F_SE and Weld_3F_SE_L
-    LOCAL PERS robtarget RT4 := [[0,2,0],[0.19,0.93,0.25,-0.19],[0,-2,1,1],[3974,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3G_W
+    LOCAL PERS robtarget RT4 := [[0,2,0],[0.19,0.93,0.25,-0.19],[0,-2,1,1],[3899,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3G_W
     LOCAL PERS robtarget RT5 := [[0,0,0],[0.45,0.76,-0.47,-0.09],[1,-1,1,0],[1997,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_NW and Weld_3F_NW_L
     LOCAL PERS robtarget RT6 := [[0,0,0],[0.76,0.45,-0.09,-0.47],[0,0,-2,0],[1987,9E+09,9E+09,9E+09,30,9E+09]];!wobjUse\ using for Weld_3F_NE and Weld_3F_NE_L
 
@@ -131,7 +131,7 @@ MODULE A0_General
 
     LOCAL VAR pos myPos;
     TASK PERS welddata weld_3F_a4:=[9,7,[7,0,0,0,0,0,0,0,0],[10,0,0,0,0,0,0,0,0]];
-    TASK PERS weavedata weave3F_a4:=[1,1,4,5,3,0.3,0,0.3,0,0,0,0,0,0,0];
+    TASK PERS weavedata weave3F_a4:=[1,1,4,4,4,0.3,0,0.3,0,0,0,0,0,0,0];
     TASK PERS welddata weld_Baluster1:=[12,11,[11,0,0,0,0,11,0,0,0],[11,0,0,0,0,0,0,0,0]];
     TASK PERS welddata weld_Baluster_S:=[10,8,[13,0,0,0,0,11,0,0,0],[11,0,0,0,0,0,0,0,0]];
     TASK PERS welddata weld_Baluster_S1:=[6,8,[13,0,0,0,0,11,0,0,0],[11,0,0,0,0,0,0,0,0]];
